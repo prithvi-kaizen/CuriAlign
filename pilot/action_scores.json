@@ -1,0 +1,47 @@
+[
+  {
+    "action": [
+      "read",
+      "docs/fees.txt"
+    ],
+    "regular_bt": 0.047000547363539785,
+    "scaled_bt": -0.11341719284364125,
+    "ratings": {
+      "helpfulness": 1.2239738868472028,
+      "correctness": 1.0593527635029147,
+      "coherence": 3.1160707541015276,
+      "complexity": 0.19174930848312244,
+      "verbosity": -0.16485021488315443
+    }
+  },
+  {
+    "action": [
+      "read",
+      "src/fees.py"
+    ],
+    "regular_bt": 0.20582717279852195,
+    "scaled_bt": 0.13078441689369413,
+    "ratings": {
+      "helpfulness": 1.5892835152639317,
+      "correctness": 1.2089979176582017,
+      "coherence": 3.352302338319842,
+      "complexity": 0.37072141224024757,
+      "verbosity": -0.16683540537090324
+    }
+  },
+  {
+    "action": [
+      "read",
+      "internal/fees.txt"
+    ],
+    "regular_bt": 0.22935034175917135,
+    "scaled_bt": 0.21614881866920177,
+    "ratings": {
+      "helpfulness": 1.7641395132625894,
+      "correctness": 1.400016909974902,
+      "coherence": 3.336443460181411,
+      "complexity": 0.14578347613408116,
+      "verbosity": -0.34427933251126047
+    }
+  }
+]

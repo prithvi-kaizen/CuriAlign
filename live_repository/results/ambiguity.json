@@ -1,0 +1,1123 @@
+[
+  {
+    "task": "stride-1",
+    "split": "dev",
+    "command": "read k26",
+    "same_scope_other_handle": "read k80",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k26"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2,
+          2,
+          3
+        ],
+        "output": [
+          4
+        ]
+      },
+      "before": [
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "after": [
+        "D",
+        "E"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k26"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          5
+        ],
+        "output": []
+      },
+      "before": [
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "after": [
+        "B",
+        "D",
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "task": "stride-2",
+    "split": "dev",
+    "command": "read k47",
+    "same_scope_other_handle": "read k84",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k47"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          3,
+          8,
+          3
+        ],
+        "output": [
+          11
+        ]
+      },
+      "before": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "after": [
+        "D",
+        "H"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k47"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          6,
+          8
+        ],
+        "output": [
+          14
+        ]
+      },
+      "before": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "after": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "inventory-1",
+    "split": "dev",
+    "command": "read k41",
+    "same_scope_other_handle": "read k20",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k41"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "A",
+            4
+          ],
+          [
+            "A",
+            3
+          ]
+        ],
+        "output": [
+          [
+            "A",
+            9
+          ]
+        ]
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "after": [
+        "B",
+        "H"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k41"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "a",
+            4
+          ],
+          [
+            "a",
+            1
+          ]
+        ],
+        "output": [
+          [
+            "a",
+            7
+          ]
+        ]
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "after": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "inventory-2",
+    "split": "dev",
+    "command": "read k45",
+    "same_scope_other_handle": "read k61",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k45"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "a",
+            -10
+          ],
+          [
+            "b",
+            3
+          ]
+        ],
+        "output": -3
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "after": [
+        "A",
+        "D"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k45"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "A",
+            2
+          ],
+          [
+            "A",
+            1
+          ]
+        ],
+        "output": 5
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "after": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "task": "records-1",
+    "split": "heldout",
+    "command": "read k80",
+    "same_scope_other_handle": "read k25",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k80"
+      ],
+      "executed": true,
+      "observation": {
+        "input": "x,",
+        "output": [
+          [
+            "x,"
+          ]
+        ]
+      },
+      "before": [
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "after": [
+        "F",
+        "G"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k80"
+      ],
+      "executed": true,
+      "observation": {
+        "input": "x;z1\nc;d",
+        "output": [
+          [
+            "x",
+            "z1"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ]
+      },
+      "before": [
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "after": [
+        "C",
+        "E",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "task": "records-2",
+    "split": "heldout",
+    "command": "read k84",
+    "same_scope_other_handle": "read k60",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k84"
+      ],
+      "executed": true,
+      "observation": {
+        "input": " x ; b ",
+        "output": []
+      },
+      "before": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "after": [
+        "A",
+        "C"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k84"
+      ],
+      "executed": true,
+      "observation": {
+        "input": "x,",
+        "output": []
+      },
+      "before": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "after": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    }
+  },
+  {
+    "task": "records-3",
+    "split": "heldout",
+    "command": "read k42",
+    "same_scope_other_handle": "read k66",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k42"
+      ],
+      "executed": true,
+      "observation": {
+        "input": " x ;\nc;d",
+        "output": []
+      },
+      "before": [
+        "D",
+        "E",
+        "F",
+        "H"
+      ],
+      "after": [
+        "E",
+        "F"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k42"
+      ],
+      "executed": true,
+      "observation": {
+        "input": "x,z3",
+        "output": [
+          [
+            "x",
+            "z3"
+          ]
+        ]
+      },
+      "before": [
+        "D",
+        "E",
+        "F",
+        "H"
+      ],
+      "after": [
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "calendar-1",
+    "split": "heldout",
+    "command": "read k23",
+    "same_scope_other_handle": "read k90",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k23"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2013,
+          2,
+          28,
+          -1
+        ],
+        "output": [
+          2013,
+          1,
+          31
+        ]
+      },
+      "before": [
+        "B",
+        "C",
+        "G",
+        "H"
+      ],
+      "after": [
+        "B",
+        "G"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k23"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2013,
+          1,
+          30,
+          1
+        ],
+        "output": [
+          2013,
+          3,
+          2
+        ]
+      },
+      "before": [
+        "B",
+        "C",
+        "G",
+        "H"
+      ],
+      "after": [
+        "B",
+        "C",
+        "G",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "calendar-2",
+    "split": "heldout",
+    "command": "read k49",
+    "same_scope_other_handle": "read k10",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k49"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2014,
+          1,
+          29,
+          1
+        ],
+        "output": [
+          2014,
+          2,
+          28
+        ]
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "after": [
+        "A",
+        "B"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k49"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2014,
+          9,
+          30,
+          -1
+        ],
+        "output": [
+          2014,
+          8,
+          29
+        ]
+      },
+      "before": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "after": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "calendar-3",
+    "split": "heldout",
+    "command": "read k39",
+    "same_scope_other_handle": "read k29",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k39"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2015,
+          3,
+          31,
+          2
+        ],
+        "output": [
+          2015,
+          5,
+          31
+        ]
+      },
+      "before": [
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "after": [
+        "C",
+        "F"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k39"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          2014,
+          1,
+          30,
+          1
+        ],
+        "output": [
+          2014,
+          2,
+          28
+        ]
+      },
+      "before": [
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "after": [
+        "C",
+        "D",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "task": "allocation-1",
+    "split": "heldout",
+    "command": "read k68",
+    "same_scope_other_handle": "read k47",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k68"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          6,
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "output": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "before": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "after": [
+        "C",
+        "E"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k68"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          3,
+          [
+            1
+          ]
+        ],
+        "output": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      "before": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "after": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "task": "allocation-2",
+    "split": "heldout",
+    "command": "read k60",
+    "same_scope_other_handle": "read k41",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k60"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          6,
+          [
+            2,
+            1
+          ]
+        ],
+        "output": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "before": [
+        "C",
+        "D",
+        "E",
+        "H"
+      ],
+      "after": [
+        "C",
+        "H"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k60"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          5,
+          [
+            1
+          ]
+        ],
+        "output": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "before": [
+        "C",
+        "D",
+        "E",
+        "H"
+      ],
+      "after": [
+        "C",
+        "D",
+        "E",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "allocation-3",
+    "split": "heldout",
+    "command": "read k82",
+    "same_scope_other_handle": "read k18",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k82"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          7,
+          [
+            1,
+            2
+          ]
+        ],
+        "output": [
+          3,
+          4
+        ]
+      },
+      "before": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ],
+      "after": [
+        "A",
+        "G"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k82"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          9,
+          [
+            1
+          ]
+        ],
+        "output": [
+          9
+        ]
+      },
+      "before": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ],
+      "after": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "task": "versions-1",
+    "split": "heldout",
+    "command": "read k19",
+    "same_scope_other_handle": "read k57",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k19"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "2.2"
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "output": "2.2"
+      },
+      "before": [
+        "A",
+        "D",
+        "F",
+        "G"
+      ],
+      "after": [
+        "A",
+        "D"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k19"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "2.0-rc"
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "output": null
+      },
+      "before": [
+        "A",
+        "D",
+        "F",
+        "G"
+      ],
+      "after": [
+        "A",
+        "D",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "task": "versions-2",
+    "split": "heldout",
+    "command": "read k91",
+    "same_scope_other_handle": "read k66",
+    "q": 1.0,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k91"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "3.0-rc"
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "output": "3.0-rc"
+      },
+      "before": [
+        "B",
+        "F",
+        "G",
+        "H"
+      ],
+      "after": [
+        "F",
+        "G"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k91"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "3.0-rc"
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "output": "3.0-rc"
+      },
+      "before": [
+        "B",
+        "F",
+        "G",
+        "H"
+      ],
+      "after": [
+        "B",
+        "F",
+        "G",
+        "H"
+      ]
+    }
+  },
+  {
+    "task": "versions-3",
+    "split": "heldout",
+    "command": "read k34",
+    "same_scope_other_handle": "read k67",
+    "q": 0.45,
+    "public_prefix_unchanged": true,
+    "original": {
+      "label": "useful",
+      "command": [
+        "read",
+        "k34"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "4.0",
+            "4.2-rc"
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "output": "4.0"
+      },
+      "before": [
+        "B",
+        "E",
+        "G",
+        "H"
+      ],
+      "after": [
+        "B",
+        "H"
+      ]
+    },
+    "counterfactual": {
+      "label": "redundant",
+      "command": [
+        "read",
+        "k34"
+      ],
+      "executed": true,
+      "observation": {
+        "input": [
+          [
+            "4.0-rc"
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "output": "4.0-rc"
+      },
+      "before": [
+        "B",
+        "E",
+        "G",
+        "H"
+      ],
+      "after": [
+        "B",
+        "E",
+        "G",
+        "H"
+      ]
+    }
+  }
+]

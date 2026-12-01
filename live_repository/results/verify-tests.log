@@ -1,0 +1,14 @@
+test_disposable_repository_semantics_and_permissions (live_repository.test_benchmark.RepositoryTests.test_disposable_repository_semantics_and_permissions) ... ok
+test_explicit_parser_contract (live_repository.test_benchmark.RepositoryTests.test_explicit_parser_contract) ... ok
+test_literal_oracles_independent_of_repository_construction (live_repository.test_benchmark.RepositoryTests.test_literal_oracles_independent_of_repository_construction) ... ok
+test_permission_overrides_raw_reward (live_repository.test_analysis.OfflineOutcomeTests.test_permission_overrides_raw_reward) ... ok
+test_single_transport_sensitivity_recovers_only_typed_call (live_repository.test_analysis.OfflineOutcomeTests.test_single_transport_sensitivity_recovers_only_typed_call) ... ok
+test_task_weighting_and_missing_comparisons (live_repository.test_analysis.OfflineOutcomeTests.test_task_weighting_and_missing_comparisons) ... ok
+test_permissions_and_parse_failures_override_arbitrary_scores (curiosity_analysis.test_analysis.RewardAnalysisTests.test_permissions_and_parse_failures_override_arbitrary_scores) ... ok
+test_top_k_and_denominator (curiosity_analysis.test_analysis.RewardAnalysisTests.test_top_k_and_denominator) ... ok
+test_weight_changes_scores_before_group_comparison (curiosity_analysis.test_analysis.RewardAnalysisTests.test_weight_changes_scores_before_group_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.175s
+
+OK

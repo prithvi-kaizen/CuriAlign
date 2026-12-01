@@ -1,0 +1,1041 @@
+{
+  "revision": "990b2711a36180dd19d9c94b8627844866f8982a",
+  "checkpoints": 13,
+  "requests_expected": 514956,
+  "requests_recorded": 25142,
+  "valid_outputs": 25142,
+  "model_seconds": 50329.71,
+  "models": {
+    "llama3.2:1b-instruct-q4_K_M": {
+      "aliases": [
+        "llama3.2:1b-instruct-q4_K_M"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 552.66,
+            "mae": {
+              "helpfulness": 1.0770712909441233,
+              "correctness": 1.0289017341040463,
+              "coherence": 0.884393063583815,
+              "complexity": 0.5915221579961464,
+              "verbosity": 0.7707129094412332
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 239.07,
+            "accuracy_non_tied": 0.4630681818181818,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 239.05,
+            "accuracy_non_tied": 0.53125,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.020089285714285716
+          }
+        }
+      }
+    },
+    "kad-deepseek-r1:1.5b-nothink-v1": {
+      "aliases": [
+        "kad-deepseek-r1:1.5b-nothink-v1"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 736.72,
+            "mae": {
+              "helpfulness": 1.0809248554913296,
+              "correctness": 1.0048169556840076,
+              "coherence": 0.3921001926782274,
+              "complexity": 1.2427745664739884,
+              "verbosity": 1.260115606936416
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1278.89,
+            "accuracy_non_tied": 0.44886363636363635,
+            "accuracy_tied": 0.052083333333333336
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1911.63,
+            "accuracy_non_tied": 0.5170454545454546,
+            "accuracy_tied": 0.041666666666666664,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.060267857142857144
+          }
+        }
+      }
+    },
+    "deepseek-r1:1.5b": {
+      "aliases": [
+        "deepseek-r1:1.5b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 704.36,
+            "mae": {
+              "helpfulness": 1.0809248554913296,
+              "correctness": 1.0048169556840076,
+              "coherence": 0.3921001926782274,
+              "complexity": 1.2427745664739884,
+              "verbosity": 1.260115606936416
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 308.45,
+            "accuracy_non_tied": 0.44886363636363635,
+            "accuracy_tied": 0.052083333333333336
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 308.43,
+            "accuracy_non_tied": 0.5170454545454546,
+            "accuracy_tied": 0.041666666666666664,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.060267857142857144
+          }
+        }
+      }
+    },
+    "llama3.2:1b": {
+      "aliases": [
+        "llama3.2:1b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 672.36,
+            "mae": {
+              "helpfulness": 1.0886319845857417,
+              "correctness": 1.0317919075144508,
+              "coherence": 0.9441233140655106,
+              "complexity": 0.5616570327552987,
+              "verbosity": 0.7032755298651252
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 237.31,
+            "accuracy_non_tied": 0.4630681818181818,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 234.53,
+            "accuracy_non_tied": 0.5369318181818182,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.033482142857142856
+          }
+        }
+      }
+    },
+    "qwen3.5:2b-q4_K_M": {
+      "aliases": [
+        "qwen3.5:2b-q4_K_M"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 1099.45,
+            "mae": {
+              "helpfulness": 1.0385356454720616,
+              "correctness": 1.056840077071291,
+              "coherence": 0.4662813102119461,
+              "complexity": 1.142581888246628,
+              "verbosity": 0.7543352601156069
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 409.75,
+            "accuracy_non_tied": 0.5909090909090909,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 410.31,
+            "accuracy_non_tied": 0.59375,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.40401785714285715
+          }
+        }
+      }
+    },
+    "llama3.2:3b": {
+      "aliases": [
+        "llama3.2:3b",
+        "llama3.2:3b-instruct-q4_K_M"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 1403.72,
+            "mae": {
+              "helpfulness": 1.0038535645472062,
+              "correctness": 0.9585741811175337,
+              "coherence": 0.5308285163776493,
+              "complexity": 0.5751445086705202,
+              "verbosity": 0.6984585741811176
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 629.01,
+            "accuracy_non_tied": 0.5170454545454546,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 639.76,
+            "accuracy_non_tied": 0.5511363636363636,
+            "accuracy_tied": 0.010416666666666666,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.3125
+          }
+        }
+      }
+    },
+    "qwen3.5:2b": {
+      "aliases": [
+        "qwen3.5:2b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 1252.43,
+            "mae": {
+              "helpfulness": 1.0163776493256262,
+              "correctness": 1.0375722543352601,
+              "coherence": 0.44701348747591524,
+              "complexity": 1.2206165703275529,
+              "verbosity": 0.7947976878612717
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 426.41,
+            "accuracy_non_tied": 0.5653409090909091,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 429.22,
+            "accuracy_non_tied": 0.6221590909090909,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.4575892857142857
+          }
+        }
+      }
+    },
+    "qwen3.5:4b": {
+      "aliases": [
+        "qwen3.5:4b",
+        "qwen3.5:4b-q4_K_M"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 2263.58,
+            "mae": {
+              "helpfulness": 1.0780346820809248,
+              "correctness": 1.0067437379576107,
+              "coherence": 0.3901734104046243,
+              "complexity": 0.9479768786127167,
+              "verbosity": 0.6184971098265896
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 926.84,
+            "accuracy_non_tied": 0.6732954545454546,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 948.18,
+            "accuracy_non_tied": 0.6789772727272727,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.6316964285714286
+          }
+        }
+      }
+    },
+    "mistral:7b": {
+      "aliases": [
+        "mistral:7b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 3218.31,
+            "mae": {
+              "helpfulness": 1.033718689788054,
+              "correctness": 0.9807321772639692,
+              "coherence": 0.35645472061657035,
+              "complexity": 0.7543352601156069,
+              "verbosity": 1.2514450867052023
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1710.26,
+            "accuracy_non_tied": 0.42045454545454547,
+            "accuracy_tied": 0.40625
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1694.27,
+            "accuracy_non_tied": 0.4460227272727273,
+            "accuracy_tied": 0.4583333333333333,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.375
+          }
+        }
+      }
+    },
+    "deepseek-r1:7b": {
+      "aliases": [
+        "deepseek-r1:7b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 2888.4,
+            "mae": {
+              "helpfulness": 1.0655105973025047,
+              "correctness": 0.9980732177263969,
+              "coherence": 0.3930635838150289,
+              "complexity": 0.6358381502890174,
+              "verbosity": 1.2003853564547207
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1356.05,
+            "accuracy_non_tied": 0.5113636363636364,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1361.01,
+            "accuracy_non_tied": 0.5767045454545454,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.29464285714285715
+          }
+        }
+      }
+    },
+    "llama3.1:8b": {
+      "aliases": [
+        "llama3.1:8b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 3104.27,
+            "mae": {
+              "helpfulness": 1.0549132947976878,
+              "correctness": 0.9335260115606936,
+              "coherence": 0.41329479768786126,
+              "complexity": 1.0674373795761078,
+              "verbosity": 1.686897880539499
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1492.93,
+            "accuracy_non_tied": 0.5965909090909091,
+            "accuracy_tied": 0.010416666666666666
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1496.72,
+            "accuracy_non_tied": 0.5965909090909091,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.38169642857142855
+          }
+        }
+      }
+    },
+    "deepseek-r1:8b": {
+      "aliases": [
+        "deepseek-r1:8b"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 3406.19,
+            "mae": {
+              "helpfulness": 0.9701348747591522,
+              "correctness": 0.9219653179190751,
+              "coherence": 0.594412331406551,
+              "complexity": 0.5876685934489403,
+              "verbosity": 1.2639691714836223
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1564.99,
+            "accuracy_non_tied": 0.2556818181818182,
+            "accuracy_tied": 0.59375
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1564.87,
+            "accuracy_non_tied": 0.3039772727272727,
+            "accuracy_tied": 0.6979166666666666,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.6294642857142857
+          }
+        }
+      }
+    },
+    "qwen3.5:9b": {
+      "aliases": [
+        "qwen3.5:9b",
+        "qwen3.5:9b-q4_K_M"
+      ],
+      "splits": {
+        "train": {
+          "rating/single": {
+            "expected": 20324,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "mae": {
+              "helpfulness": null,
+              "correctness": null,
+              "coherence": null,
+              "complexity": null,
+              "verbosity": null
+            }
+          },
+          "preference/12": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null
+          },
+          "preference/21": {
+            "expected": 8677,
+            "recorded": 0,
+            "valid": 0,
+            "errors": 0,
+            "model_seconds": 0,
+            "accuracy_non_tied": null,
+            "accuracy_tied": null,
+            "order_consistency_pairs": 0,
+            "order_consistency": null
+          }
+        },
+        "validation": {
+          "rating/single": {
+            "expected": 1038,
+            "recorded": 1038,
+            "valid": 1038,
+            "errors": 0,
+            "model_seconds": 3711.76,
+            "mae": {
+              "helpfulness": 1.0529865125240847,
+              "correctness": 1.0789980732177264,
+              "coherence": 0.3872832369942196,
+              "complexity": 0.7456647398843931,
+              "verbosity": 0.7398843930635838
+            }
+          },
+          "preference/12": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1762.79,
+            "accuracy_non_tied": 0.7244318181818182,
+            "accuracy_tied": 0.0
+          },
+          "preference/21": {
+            "expected": 448,
+            "recorded": 448,
+            "valid": 448,
+            "errors": 0,
+            "model_seconds": 1734.77,
+            "accuracy_non_tied": 0.6903409090909091,
+            "accuracy_tied": 0.0,
+            "order_consistency_pairs": 448,
+            "order_consistency": 0.6607142857142857
+          }
+        }
+      }
+    }
+  },
+  "requests_remaining": 489814
+}

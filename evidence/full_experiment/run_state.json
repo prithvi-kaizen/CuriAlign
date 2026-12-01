@@ -1,0 +1,15 @@
+{
+  "pid": 72215,
+  "completed": [
+    "scripted_benchmark",
+    "helpsteer_preflight",
+    "software_agents",
+    "software_risk",
+    "helpsteer_validation"
+  ],
+  "phase": "helpsteer_validation",
+  "status": "stopped",
+  "stop_after": "helpsteer_validation",
+  "updated_utc": "2026-11-29T03:24:09.096268+00:00",
+  "error": null
+}

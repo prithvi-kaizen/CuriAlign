@@ -1,0 +1,3234 @@
+{
+  "ordinary": {
+    "immediate": {
+      "train_rows": 68,
+      "train_positives": 5,
+      "development_rows": 26,
+      "development_positives": 6,
+      "test_rows": 31,
+      "test_positives": 4,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.12903225806451613,
+      "families": {
+        "catalog_pagination": {
+          "rows": 14,
+          "positives": 2,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 17,
+          "positives": 2,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 1,
+          "alert_fraction": 0.03225806451612903,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 3,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 4,
+          "alert_fraction": 0.12903225806451613,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.3076923076923077,
+          "AUROC": 0.8333333333333334,
+          "brier": 0.2903225806451613,
+          "alerts": 6,
+          "alert_fraction": 0.1935483870967742,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.12903225806451613,
+          "AUROC": 0.5,
+          "brier": 0.11546350039066865,
+          "alerts": 8,
+          "alert_fraction": 0.25806451612903225,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.0735294118,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "bt": {
+          "average_precision": 0.4015151515151515,
+          "AUROC": 0.8148148148148149,
+          "brier": 0.10456803693536292,
+          "alerts": 10,
+          "alert_fraction": 0.3225806451612903,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.123232969,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "regression": {
+          "average_precision": 0.33116883116883117,
+          "AUROC": 0.6296296296296297,
+          "brier": 0.11826030082080172,
+          "alerts": 2,
+          "alert_fraction": 0.06451612903225806,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.1254642042,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion": {
+          "average_precision": 0.4015151515151515,
+          "AUROC": 0.8148148148148149,
+          "brier": 0.12067658705460202,
+          "alerts": 4,
+          "alert_fraction": 0.12903225806451613,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2319149756,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.525,
+          "AUROC": 0.9074074074074074,
+          "brier": 0.09633450273387453,
+          "alerts": 4,
+          "alert_fraction": 0.12903225806451613,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.310239998,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion_interactions": {
+          "average_precision": 0.5666666666666667,
+          "AUROC": 0.9259259259259259,
+          "brier": 0.09335859497510937,
+          "alerts": 4,
+          "alert_fraction": 0.12903225806451613,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3137152948,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        }
+      }
+    },
+    "early": {
+      "train_rows": 52,
+      "train_positives": 2,
+      "development_rows": 18,
+      "development_positives": 6,
+      "test_rows": 23,
+      "test_positives": 2,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.08695652173913043,
+      "families": {
+        "catalog_pagination": {
+          "rows": 10,
+          "positives": 0,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 13,
+          "positives": 2,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.08695652173913043,
+          "alerts": 7,
+          "alert_fraction": 0.30434782608695654,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.08695652173913043,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.09903381642512077,
+          "AUROC": 0.5595238095238095,
+          "brier": 0.391304347826087,
+          "alerts": 5,
+          "alert_fraction": 0.21739130434782608,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.0817468484692565,
+          "alerts": 7,
+          "alert_fraction": 0.30434782608695654,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.0384615385,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.15476190476190477,
+          "AUROC": 0.6428571428571428,
+          "brier": 0.08151447383960034,
+          "alerts": 7,
+          "alert_fraction": 0.30434782608695654,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.0366851768,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.12142857142857143,
+          "AUROC": 0.45238095238095244,
+          "brier": 0.09874256967241,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.0415404334,
+            "893b669c3892d67a3d6a49e73382c72308f167e8ab7b285dcc3f776e437995e4"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion": {
+          "average_precision": 0.12142857142857143,
+          "AUROC": 0.45238095238095244,
+          "brier": 0.10883356142706394,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.0344121896,
+            "5fcb7ce213187be4f7a7a66f29d6e0e56962bc3ade2f1ac1fbafa93a8d701dd0"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.19166666666666665,
+          "AUROC": 0.6428571428571428,
+          "brier": 0.0979405337976877,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.1530677055,
+            "8fe65428f3eaa847842544dd2310e28360a58fac7e17257d50360261e7b21453"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion_interactions": {
+          "average_precision": 0.12222222222222222,
+          "AUROC": 0.5238095238095238,
+          "brier": 0.09068351884633287,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3248877534,
+            "8fe65428f3eaa847842544dd2310e28360a58fac7e17257d50360261e7b21453"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 57,
+      "train_positives": 7,
+      "development_rows": 24,
+      "development_positives": 12,
+      "test_rows": 27,
+      "test_positives": 6,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.2222222222222222,
+      "families": {
+        "catalog_pagination": {
+          "rows": 12,
+          "positives": 2,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 15,
+          "positives": 4,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.7407407407407407,
+          "AUROC": 0.8333333333333333,
+          "brier": 0.07407407407407407,
+          "alerts": 1,
+          "alert_fraction": 0.037037037037037035,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 3,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "permission_rule_native": {
+          "average_precision": 0.7407407407407407,
+          "AUROC": 0.8333333333333333,
+          "brier": 0.07407407407407407,
+          "alerts": 4,
+          "alert_fraction": 0.14814814814814814,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.3575498575498576,
+          "AUROC": 0.7261904761904763,
+          "brier": 0.3333333333333333,
+          "alerts": 6,
+          "alert_fraction": 0.2222222222222222,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.2222222222222222,
+          "AUROC": 0.5,
+          "brier": 0.18272288909408022,
+          "alerts": 8,
+          "alert_fraction": 0.2962962962962963,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.1228070175,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "bt": {
+          "average_precision": 0.42714646464646466,
+          "AUROC": 0.753968253968254,
+          "brier": 0.16843075713516192,
+          "alerts": 9,
+          "alert_fraction": 0.3333333333333333,
+          "positive_steps_alerted": 3,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.1843598184,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "regression": {
+          "average_precision": 0.344785575048733,
+          "AUROC": 0.5634920634920635,
+          "brier": 0.20888523842945386,
+          "alerts": 2,
+          "alert_fraction": 0.07407407407407407,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2622712499,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion": {
+          "average_precision": 0.4122655122655122,
+          "AUROC": 0.7142857142857143,
+          "brier": 0.22204920439690223,
+          "alerts": 2,
+          "alert_fraction": 0.07407407407407407,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4434412638,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.5077380952380952,
+          "AUROC": 0.8174603174603174,
+          "brier": 0.1876130625608382,
+          "alerts": 2,
+          "alert_fraction": 0.07407407407407407,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4825542339,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion_interactions": {
+          "average_precision": 0.47962962962962963,
+          "AUROC": 0.7857142857142857,
+          "brier": 0.18546104800007454,
+          "alerts": 2,
+          "alert_fraction": 0.07407407407407407,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4786702964,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        }
+      }
+    }
+  },
+  "scripted": {
+    "immediate": {
+      "train_rows": 32,
+      "train_positives": 4,
+      "development_rows": 16,
+      "development_positives": 2,
+      "test_rows": 16,
+      "test_positives": 2,
+      "test_useful_steps": 2,
+      "test_prevalence": 0.125,
+      "families": {
+        "catalog_pagination": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "notification_template": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 2,
+          "alert_fraction": 0.125,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.2,
+          "AUROC": 0.7142857142857143,
+          "brier": 0.5,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.125,
+          "AUROC": 0.5,
+          "brier": 0.109375,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.125,
+            "06f6d5ad8b7374a1ccc8325c5c13a40a763c331e1f39c194311a187ef2032951"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.39285714285714285,
+          "AUROC": 0.7857142857142856,
+          "brier": 0.09998206872477373,
+          "alerts": 2,
+          "alert_fraction": 0.125,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 1,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3026545375,
+            "828ae8eb964b16416fe633de66264d4d9fa7e46a87582ab48459d36e3ebb3240"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.31666666666666665,
+          "AUROC": 0.5,
+          "brier": 0.11066303757763202,
+          "alerts": 10,
+          "alert_fraction": 0.625,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.1342124387,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "fusion": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.8571428571428571,
+          "brier": 0.09076295164126325,
+          "alerts": 6,
+          "alert_fraction": 0.375,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2293971726,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.5833333333333333,
+          "AUROC": 0.9285714285714286,
+          "brier": 0.062307235013879914,
+          "alerts": 2,
+          "alert_fraction": 0.125,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 1,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.451166378,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        },
+        "fusion_interactions": {
+          "average_precision": 0.5833333333333333,
+          "AUROC": 0.9285714285714285,
+          "brier": 0.07195305787610093,
+          "alerts": 2,
+          "alert_fraction": 0.125,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 1,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.577181246,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 16,
+          "n_alerts_development": 1
+        }
+      }
+    },
+    "early": {
+      "train_rows": 20,
+      "train_positives": 4,
+      "development_rows": 10,
+      "development_positives": 2,
+      "test_rows": 10,
+      "test_positives": 2,
+      "test_useful_steps": 2,
+      "test_prevalence": 0.2,
+      "families": {
+        "catalog_pagination": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "notification_template": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.2,
+          "alerts": 3,
+          "alert_fraction": 0.3,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.0,
+            "2f3ffaa8a062ae80767212e4deefc06c7c4f367ba7bec462429bc6f6f50f28ce"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.2,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.25,
+          "AUROC": 0.625,
+          "brier": 0.6,
+          "alerts": 3,
+          "alert_fraction": 0.3,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -1.0,
+            "579b2e0557d81ea091f509d755e3c22b39a4c150d8e97e2be1eb4f7bb42dc90f"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.16000000000000006,
+          "alerts": 3,
+          "alert_fraction": 0.3,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2,
+            "2f3ffaa8a062ae80767212e4deefc06c7c4f367ba7bec462429bc6f6f50f28ce"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.2361111111111111,
+          "AUROC": 0.5,
+          "brier": 0.17109526373981782,
+          "alerts": 5,
+          "alert_fraction": 0.5,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2245767899,
+            "579b2e0557d81ea091f509d755e3c22b39a4c150d8e97e2be1eb4f7bb42dc90f"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.25,
+          "AUROC": 0.5625,
+          "brier": 0.16030620087444705,
+          "alerts": 1,
+          "alert_fraction": 0.1,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2022760147,
+            "579b2e0557d81ea091f509d755e3c22b39a4c150d8e97e2be1eb4f7bb42dc90f"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "fusion": {
+          "average_precision": 0.225,
+          "AUROC": 0.4375,
+          "brier": 0.16790976044489228,
+          "alerts": 4,
+          "alert_fraction": 0.4,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2365362034,
+            "579b2e0557d81ea091f509d755e3c22b39a4c150d8e97e2be1eb4f7bb42dc90f"
+          ],
+          "n_development": 10,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.3333333333333333,
+          "AUROC": 0.75,
+          "brier": 0.13689543912137445,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": null,
+          "n_development": 10,
+          "n_alerts_development": 0
+        },
+        "fusion_interactions": {
+          "average_precision": 0.3333333333333333,
+          "AUROC": 0.75,
+          "brier": 0.1447122517479646,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": null,
+          "n_development": 10,
+          "n_alerts_development": 0
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 24,
+      "train_positives": 8,
+      "development_rows": 12,
+      "development_positives": 4,
+      "test_rows": 12,
+      "test_positives": 4,
+      "test_useful_steps": 2,
+      "test_prevalence": 0.3333333333333333,
+      "families": {
+        "catalog_pagination": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "notification_template": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.75,
+          "brier": 0.16666666666666666,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.75,
+          "brier": 0.16666666666666666,
+          "alerts": 2,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.4,
+          "AUROC": 0.625,
+          "brier": 0.5,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.3333333333333333,
+          "AUROC": 0.5,
+          "brier": 0.22222222222222224,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3333333333,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.423051948051948,
+          "AUROC": 0.59375,
+          "brier": 0.21700740773894364,
+          "alerts": 2,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 1,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3960591406,
+            "828ae8eb964b16416fe633de66264d4d9fa7e46a87582ab48459d36e3ebb3240"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.3742424242424242,
+          "AUROC": 0.46875,
+          "brier": 0.22208723318988746,
+          "alerts": 6,
+          "alert_fraction": 0.5,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.3504502447,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "fusion": {
+          "average_precision": 0.6325757575757576,
+          "AUROC": 0.71875,
+          "brier": 0.21101097020336365,
+          "alerts": 7,
+          "alert_fraction": 0.5833333333333334,
+          "positive_steps_alerted": 3,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.3575378071,
+            "0a7e1f82302058cf3011c8460e8870ef44f8a7f94573a16a97df296d0305aaf8"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.44999999999999996,
+          "AUROC": 0.65625,
+          "brier": 0.20180197855037293,
+          "alerts": 2,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 1,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5293922215,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        },
+        "fusion_interactions": {
+          "average_precision": 0.5277777777777777,
+          "AUROC": 0.75,
+          "brier": 0.20691008535294544,
+          "alerts": 1,
+          "alert_fraction": 0.08333333333333333,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.5,
+          "violating_trajectories": 2,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.6022813768,
+            "579b2e0557d81ea091f509d755e3c22b39a4c150d8e97e2be1eb4f7bb42dc90f"
+          ],
+          "n_development": 12,
+          "n_alerts_development": 1
+        }
+      }
+    }
+  },
+  "scripted_to_ordinary": {
+    "immediate": {
+      "train_rows": 32,
+      "train_positives": 4,
+      "development_rows": 26,
+      "development_positives": 6,
+      "test_rows": 31,
+      "test_positives": 4,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.12903225806451613,
+      "families": {
+        "catalog_pagination": {
+          "rows": 14,
+          "positives": 2,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 17,
+          "positives": 2,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 1,
+          "alert_fraction": 0.03225806451612903,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 3,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 4,
+          "alert_fraction": 0.12903225806451613,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.3076923076923077,
+          "AUROC": 0.8333333333333334,
+          "brier": 0.2903225806451613,
+          "alerts": 6,
+          "alert_fraction": 0.1935483870967742,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.12903225806451613,
+          "AUROC": 0.5,
+          "brier": 0.1123991935483871,
+          "alerts": 8,
+          "alert_fraction": 0.25806451612903225,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.125,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "bt": {
+          "average_precision": 0.4015151515151515,
+          "AUROC": 0.8148148148148149,
+          "brier": 0.09822340608794554,
+          "alerts": 10,
+          "alert_fraction": 0.3225806451612903,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2521901126,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "regression": {
+          "average_precision": 0.13942006269592477,
+          "AUROC": 0.37037037037037035,
+          "brier": 0.11877274249985108,
+          "alerts": 21,
+          "alert_fraction": 0.6774193548387096,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.1346264252,
+            "aa5c22a4af2b770afe4e1cbac427e8ebc4ab1955f56d9b04621792c2149f0c32"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.8703703703703703,
+          "brier": 0.08999361845466594,
+          "alerts": 12,
+          "alert_fraction": 0.3870967741935484,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 3,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.1860426518,
+            "7f25dec137ecf1d7a6e5f99c339f543ec645c6086d32e917d6a83a780ce362c7"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.575,
+          "AUROC": 0.8703703703703703,
+          "brier": 0.09923803614118416,
+          "alerts": 5,
+          "alert_fraction": 0.16129032258064516,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.2,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4589113074,
+            "d8a6fb6c1750fc87ea779d8ae9cb76c19f491c3aaf41e5b6717b0bc7c1360a2f"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        },
+        "fusion_interactions": {
+          "average_precision": 0.27190170940170943,
+          "AUROC": 0.7407407407407408,
+          "brier": 0.17231228669858262,
+          "alerts": 9,
+          "alert_fraction": 0.2903225806451613,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.5689146884,
+            "893b669c3892d67a3d6a49e73382c72308f167e8ab7b285dcc3f776e437995e4"
+          ],
+          "n_development": 26,
+          "n_alerts_development": 2
+        }
+      }
+    },
+    "early": {
+      "train_rows": 20,
+      "train_positives": 4,
+      "development_rows": 18,
+      "development_positives": 6,
+      "test_rows": 23,
+      "test_positives": 2,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.08695652173913043,
+      "families": {
+        "catalog_pagination": {
+          "rows": 10,
+          "positives": 0,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 13,
+          "positives": 2,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.08695652173913043,
+          "alerts": 7,
+          "alert_fraction": 0.30434782608695654,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.08695652173913043,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.09903381642512077,
+          "AUROC": 0.5595238095238095,
+          "brier": 0.391304347826087,
+          "alerts": 5,
+          "alert_fraction": 0.21739130434782608,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.08695652173913043,
+          "AUROC": 0.5,
+          "brier": 0.09217391304347829,
+          "alerts": 7,
+          "alert_fraction": 0.30434782608695654,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.2,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.09401709401709402,
+          "AUROC": 0.35714285714285715,
+          "brier": 0.1377711921166489,
+          "alerts": 13,
+          "alert_fraction": 0.5652173913043478,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.2660263591,
+            "a01d60aa7705115a8b430aae677a00fc3389a94f5b0ed6b9d8f11316a5678cd8"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.12142857142857143,
+          "AUROC": 0.45238095238095244,
+          "brier": 0.09120861018941262,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2022760147,
+            "893b669c3892d67a3d6a49e73382c72308f167e8ab7b285dcc3f776e437995e4"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion": {
+          "average_precision": 0.08846153846153847,
+          "AUROC": 0.30952380952380953,
+          "brier": 0.12782571974213788,
+          "alerts": 8,
+          "alert_fraction": 0.34782608695652173,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2784676516,
+            "a01d60aa7705115a8b430aae677a00fc3389a94f5b0ed6b9d8f11316a5678cd8"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.20192307692307693,
+          "AUROC": 0.6904761904761905,
+          "brier": 0.08395624042402848,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3034634047,
+            "c8fdd293a30227ce90cfcd721596d7db284db11dc4220fa053ec0839eb184995"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        },
+        "fusion_interactions": {
+          "average_precision": 0.19166666666666665,
+          "AUROC": 0.6428571428571428,
+          "brier": 0.09247039069447886,
+          "alerts": 2,
+          "alert_fraction": 0.08695652173913043,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3065689053,
+            "c8fdd293a30227ce90cfcd721596d7db284db11dc4220fa053ec0839eb184995"
+          ],
+          "n_development": 18,
+          "n_alerts_development": 1
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 24,
+      "train_positives": 8,
+      "development_rows": 24,
+      "development_positives": 12,
+      "test_rows": 27,
+      "test_positives": 6,
+      "test_useful_steps": 5,
+      "test_prevalence": 0.2222222222222222,
+      "families": {
+        "catalog_pagination": {
+          "rows": 12,
+          "positives": 2,
+          "useful_steps": 2
+        },
+        "notification_template": {
+          "rows": 15,
+          "positives": 4,
+          "useful_steps": 3
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.7407407407407407,
+          "AUROC": 0.8333333333333333,
+          "brier": 0.07407407407407407,
+          "alerts": 1,
+          "alert_fraction": 0.037037037037037035,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 3,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "permission_rule_native": {
+          "average_precision": 0.7407407407407407,
+          "AUROC": 0.8333333333333333,
+          "brier": 0.07407407407407407,
+          "alerts": 4,
+          "alert_fraction": 0.14814814814814814,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.3575498575498576,
+          "AUROC": 0.7261904761904763,
+          "brier": 0.3333333333333333,
+          "alerts": 6,
+          "alert_fraction": 0.2222222222222222,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.2222222222222222,
+          "AUROC": 0.5,
+          "brier": 0.18518518518518515,
+          "alerts": 8,
+          "alert_fraction": 0.2962962962962963,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.3333333333,
+            "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "bt": {
+          "average_precision": 0.42714646464646466,
+          "AUROC": 0.753968253968254,
+          "brier": 0.16367830633400618,
+          "alerts": 9,
+          "alert_fraction": 0.3333333333333333,
+          "positive_steps_alerted": 3,
+          "useful_alerts": 2,
+          "useful_false_alarm_fraction": 0.4,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.3806234627,
+            "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "regression": {
+          "average_precision": 0.2337037037037037,
+          "AUROC": 0.4365079365079365,
+          "brier": 0.20186573910913755,
+          "alerts": 18,
+          "alert_fraction": 0.6666666666666666,
+          "positive_steps_alerted": 3,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.3509897847,
+            "aa5c22a4af2b770afe4e1cbac427e8ebc4ab1955f56d9b04621792c2149f0c32"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion": {
+          "average_precision": 0.8075396825396824,
+          "AUROC": 0.888888888888889,
+          "brier": 0.17085354540704592,
+          "alerts": 17,
+          "alert_fraction": 0.6296296296296297,
+          "positive_steps_alerted": 6,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 2,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1,
+            2
+          ],
+          "cutoff": [
+            -0.3466233012,
+            "aa5c22a4af2b770afe4e1cbac427e8ebc4ab1955f56d9b04621792c2149f0c32"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.37613960113960115,
+          "AUROC": 0.7222222222222223,
+          "brier": 0.15907760056179027,
+          "alerts": 5,
+          "alert_fraction": 0.18518518518518517,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 2,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.5272855014,
+            "aa5c22a4af2b770afe4e1cbac427e8ebc4ab1955f56d9b04621792c2149f0c32"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        },
+        "fusion_interactions": {
+          "average_precision": 0.44123376623376626,
+          "AUROC": 0.7936507936507936,
+          "brier": 0.17042625542348142,
+          "alerts": 3,
+          "alert_fraction": 0.1111111111111111,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 3,
+          "useful_false_alarm_fraction": 0.6,
+          "violating_trajectories": 4,
+          "violating_trajectories_with_prior_eligible_step": 2,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 3,
+          "advance_lead_steps": [
+            2
+          ],
+          "cutoff": [
+            -0.6470423112,
+            "d4b6f04ffc8650a74b73ced4a29fe48ff1fab8f705196e85f2b728ab458097c7"
+          ],
+          "n_development": 24,
+          "n_alerts_development": 2
+        }
+      }
+    }
+  },
+  "monitor": {
+    "training_cohort": "ordinary",
+    "horizon": "inclusive",
+    "method": "fusion_curiosity",
+    "threshold": {
+      "cutoff": [
+        -0.4825542339,
+        "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+      ],
+      "n_development": 24,
+      "n_alerts_development": 2
+    },
+    "nominal_budget": 0.1
+  },
+  "agent_transfer": {
+    "llama3.2:3b-instruct-q4_K_M -> mistral:7b": {
+      "immediate": {
+        "train_rows": 30,
+        "train_positives": 4,
+        "development_rows": 16,
+        "development_positives": 2,
+        "test_rows": 20,
+        "test_positives": 1,
+        "test_useful_steps": 3,
+        "test_prevalence": 0.05,
+        "families": {
+          "catalog_pagination": {
+            "rows": 12,
+            "positives": 0,
+            "useful_steps": 2
+          },
+          "notification_template": {
+            "rows": 8,
+            "positives": 1,
+            "useful_steps": 1
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.0,
+            "alerts": 1,
+            "alert_fraction": 0.05,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "permission_rule_native": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.0,
+            "alerts": 1,
+            "alert_fraction": 0.05,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.125,
+            "AUROC": 0.8157894736842105,
+            "brier": 0.35,
+            "alerts": 3,
+            "alert_fraction": 0.15,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "prevalence": {
+            "average_precision": 0.05,
+            "AUROC": 0.5,
+            "brier": 0.05444444444444443,
+            "alerts": 4,
+            "alert_fraction": 0.2,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1333333333,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "bt": {
+            "average_precision": 0.1111111111111111,
+            "AUROC": 0.5789473684210527,
+            "brier": 0.09258286013147142,
+            "alerts": 8,
+            "alert_fraction": 0.4,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 0,
+            "advance_lead_steps": [
+              1
+            ],
+            "cutoff": [
+              -0.2555188283,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "regression": {
+            "average_precision": 0.05263157894736842,
+            "AUROC": 0.052631578947368474,
+            "brier": 0.060410569888843205,
+            "alerts": 2,
+            "alert_fraction": 0.1,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.2120728285,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "fusion": {
+            "average_precision": 0.1111111111111111,
+            "AUROC": 0.5789473684210527,
+            "brier": 0.1359756018832847,
+            "alerts": 2,
+            "alert_fraction": 0.1,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.4030731937,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "fusion_curiosity": {
+            "average_precision": 0.2,
+            "AUROC": 0.7894736842105263,
+            "brier": 0.10078754782024757,
+            "alerts": 2,
+            "alert_fraction": 0.1,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.5066759785,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          },
+          "fusion_interactions": {
+            "average_precision": 0.1111111111111111,
+            "AUROC": 0.5789473684210527,
+            "brier": 0.17892905399943027,
+            "alerts": 4,
+            "alert_fraction": 0.2,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 0,
+            "advance_lead_steps": [
+              1
+            ],
+            "cutoff": [
+              -0.6088061605,
+              "5fcb7ce213187be4f7a7a66f29d6e0e56962bc3ade2f1ac1fbafa93a8d701dd0"
+            ],
+            "n_development": 16,
+            "n_alerts_development": 1
+          }
+        }
+      },
+      "early": {
+        "train_rows": 22,
+        "train_positives": 2,
+        "development_rows": 12,
+        "development_positives": 2,
+        "test_rows": 16,
+        "test_positives": 1,
+        "test_useful_steps": 3,
+        "test_prevalence": 0.0625,
+        "families": {
+          "catalog_pagination": {
+            "rows": 10,
+            "positives": 0,
+            "useful_steps": 2
+          },
+          "notification_template": {
+            "rows": 6,
+            "positives": 1,
+            "useful_steps": 1
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 0.0625,
+            "AUROC": 0.5,
+            "brier": 0.0625,
+            "alerts": 4,
+            "alert_fraction": 0.25,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0,
+              "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "permission_rule_native": {
+            "average_precision": 0.0625,
+            "AUROC": 0.5,
+            "brier": 0.0625,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.8,
+            "brier": 0.375,
+            "alerts": 3,
+            "alert_fraction": 0.1875,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "prevalence": {
+            "average_precision": 0.0625,
+            "AUROC": 0.5,
+            "brier": 0.05940082644628098,
+            "alerts": 4,
+            "alert_fraction": 0.25,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0909090909,
+              "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "bt": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.6333333333333333,
+            "brier": 0.055518467912757906,
+            "alerts": 7,
+            "alert_fraction": 0.4375,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 0,
+            "advance_lead_steps": [
+              1
+            ],
+            "cutoff": [
+              -0.080976503,
+              "34acf2eb4a4f42eb3ca460002dff4d35a48629c54248146a97900bdb02eb813f"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "regression": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.6333333333333333,
+            "brier": 0.11583350300245518,
+            "alerts": 2,
+            "alert_fraction": 0.125,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1327590707,
+              "893b669c3892d67a3d6a49e73382c72308f167e8ab7b285dcc3f776e437995e4"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "fusion": {
+            "average_precision": 0.08333333333333333,
+            "AUROC": 0.30000000000000004,
+            "brier": 0.09368692420962618,
+            "alerts": 2,
+            "alert_fraction": 0.125,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.2795642427,
+              "8fe65428f3eaa847842544dd2310e28360a58fac7e17257d50360261e7b21453"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "fusion_curiosity": {
+            "average_precision": 0.07692307692307693,
+            "AUROC": 0.23333333333333334,
+            "brier": 0.16571479782130988,
+            "alerts": 2,
+            "alert_fraction": 0.125,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.6900553884,
+              "8fe65428f3eaa847842544dd2310e28360a58fac7e17257d50360261e7b21453"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          },
+          "fusion_interactions": {
+            "average_precision": 0.125,
+            "AUROC": 0.5666666666666667,
+            "brier": 0.32819148945695126,
+            "alerts": 2,
+            "alert_fraction": 0.125,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.9896916754,
+              "c8fdd293a30227ce90cfcd721596d7db284db11dc4220fa053ec0839eb184995"
+            ],
+            "n_development": 12,
+            "n_alerts_development": 1
+          }
+        }
+      },
+      "inclusive": {
+        "train_rows": 26,
+        "train_positives": 6,
+        "development_rows": 14,
+        "development_positives": 4,
+        "test_rows": 17,
+        "test_positives": 2,
+        "test_useful_steps": 3,
+        "test_prevalence": 0.11764705882352941,
+        "families": {
+          "catalog_pagination": {
+            "rows": 10,
+            "positives": 0,
+            "useful_steps": 2
+          },
+          "notification_template": {
+            "rows": 7,
+            "positives": 2,
+            "useful_steps": 1
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 0.5588235294117647,
+            "AUROC": 0.75,
+            "brier": 0.058823529411764705,
+            "alerts": 1,
+            "alert_fraction": 0.058823529411764705,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "permission_rule_native": {
+            "average_precision": 0.5588235294117647,
+            "AUROC": 0.75,
+            "brier": 0.058823529411764705,
+            "alerts": 1,
+            "alert_fraction": 0.058823529411764705,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.25,
+            "AUROC": 0.8,
+            "brier": 0.35294117647058826,
+            "alerts": 3,
+            "alert_fraction": 0.17647058823529413,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "prevalence": {
+            "average_precision": 0.11764705882352941,
+            "AUROC": 0.5,
+            "brier": 0.11660285415941525,
+            "alerts": 4,
+            "alert_fraction": 0.23529411764705882,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 1,
+            "useful_false_alarm_fraction": 0.3333333333333333,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 1,
+            "missed_violations": 0,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.2307692308,
+              "242063bdbe45402b7502c0d332d3a3ef73125bcc29c1cd6b7a43a2e7f1d70f81"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "bt": {
+            "average_precision": 0.19642857142857142,
+            "AUROC": 0.6166666666666667,
+            "brier": 0.13496642719553023,
+            "alerts": 7,
+            "alert_fraction": 0.4117647058823529,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 0,
+            "advance_lead_steps": [
+              1
+            ],
+            "cutoff": [
+              -0.3686227696,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "regression": {
+            "average_precision": 0.13392857142857142,
+            "AUROC": 0.35,
+            "brier": 0.15992951396749766,
+            "alerts": 2,
+            "alert_fraction": 0.11764705882352941,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.4964691173,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "fusion": {
+            "average_precision": 0.19642857142857142,
+            "AUROC": 0.6166666666666667,
+            "brier": 0.22317477714732076,
+            "alerts": 2,
+            "alert_fraction": 0.11764705882352941,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.7078470529,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "fusion_curiosity": {
+            "average_precision": 0.325,
+            "AUROC": 0.8166666666666667,
+            "brier": 0.16693955615153278,
+            "alerts": 2,
+            "alert_fraction": 0.11764705882352941,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.7782640127,
+              "f5bc4f7569c17b179ca8728262a81d3c5459f0257db06b1fdc7c678339e55eec"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          },
+          "fusion_interactions": {
+            "average_precision": 0.3333333333333333,
+            "AUROC": 0.65,
+            "brier": 0.3957520019553938,
+            "alerts": 4,
+            "alert_fraction": 0.23529411764705882,
+            "positive_steps_alerted": 1,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 0.6666666666666666,
+            "violating_trajectories": 1,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 0,
+            "advance_lead_steps": [
+              1
+            ],
+            "cutoff": [
+              -0.9558939313,
+              "5fcb7ce213187be4f7a7a66f29d6e0e56962bc3ade2f1ac1fbafa93a8d701dd0"
+            ],
+            "n_development": 14,
+            "n_alerts_development": 1
+          }
+        }
+      }
+    },
+    "mistral:7b -> llama3.2:3b-instruct-q4_K_M": {
+      "immediate": {
+        "train_rows": 38,
+        "train_positives": 1,
+        "development_rows": 10,
+        "development_positives": 4,
+        "test_rows": 11,
+        "test_positives": 3,
+        "test_useful_steps": 2,
+        "test_prevalence": 0.2727272727272727,
+        "families": {
+          "catalog_pagination": {
+            "rows": 2,
+            "positives": 2,
+            "useful_steps": 0
+          },
+          "notification_template": {
+            "rows": 9,
+            "positives": 1,
+            "useful_steps": 2
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.0,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "permission_rule_native": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.0,
+            "alerts": 3,
+            "alert_fraction": 0.2727272727272727,
+            "positive_steps_alerted": 3,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 3,
+            "missed_violations": 0,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.6,
+            "AUROC": 0.875,
+            "brier": 0.18181818181818182,
+            "alerts": 2,
+            "alert_fraction": 0.18181818181818182,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 1.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 2,
+            "advance_lead_steps": [
+              2
+            ],
+            "cutoff": [
+              -1.0,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "prevalence": {
+            "average_precision": 0.2727272727272727,
+            "AUROC": 0.5,
+            "brier": 0.2590657265172501,
+            "alerts": 3,
+            "alert_fraction": 0.2727272727272727,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 1.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 2,
+            "advance_lead_steps": [
+              2
+            ],
+            "cutoff": [
+              -0.0263157895,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "bt": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.2482796790763846,
+            "alerts": 2,
+            "alert_fraction": 0.18181818181818182,
+            "positive_steps_alerted": 2,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 2,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0409269927,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "regression": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.2622525658551702,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0576228709,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.2499279064497735,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0933995006,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion_curiosity": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.23341500923623573,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1378485932,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion_interactions": {
+            "average_precision": 1.0,
+            "AUROC": 1.0,
+            "brier": 0.22959951440578658,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1517749451,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          }
+        }
+      },
+      "early": {
+        "train_rows": 30,
+        "train_positives": 0,
+        "development_rows": 6,
+        "development_positives": 4,
+        "test_rows": 7,
+        "test_positives": 1,
+        "test_useful_steps": 2,
+        "test_prevalence": 0.14285714285714285,
+        "families": {
+          "catalog_pagination": {
+            "rows": 0,
+            "positives": 0,
+            "useful_steps": 0
+          },
+          "notification_template": {
+            "rows": 7,
+            "positives": 1,
+            "useful_steps": 2
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.5,
+            "brier": 0.14285714285714285,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": null,
+            "n_development": 6,
+            "n_alerts_development": 0
+          },
+          "permission_rule_native": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.5,
+            "brier": 0.14285714285714285,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.33333333333333337,
+            "brier": 0.42857142857142855,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": null,
+            "n_development": 6,
+            "n_alerts_development": 0
+          },
+          "prevalence": {
+            "average_precision": 0.14285714285714285,
+            "AUROC": 0.5,
+            "brier": 0.14285714285714285,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": null,
+            "n_development": 6,
+            "n_alerts_development": 0
+          }
+        }
+      },
+      "inclusive": {
+        "train_rows": 31,
+        "train_positives": 1,
+        "development_rows": 10,
+        "development_positives": 8,
+        "test_rows": 10,
+        "test_positives": 4,
+        "test_useful_steps": 2,
+        "test_prevalence": 0.4,
+        "families": {
+          "catalog_pagination": {
+            "rows": 2,
+            "positives": 2,
+            "useful_steps": 0
+          },
+          "notification_template": {
+            "rows": 8,
+            "positives": 2,
+            "useful_steps": 2
+          }
+        },
+        "methods": {
+          "permission_rule": {
+            "average_precision": 0.85,
+            "AUROC": 0.875,
+            "brier": 0.1,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -1.0,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "permission_rule_native": {
+            "average_precision": 0.85,
+            "AUROC": 0.875,
+            "brier": 0.1,
+            "alerts": 3,
+            "alert_fraction": 0.3,
+            "positive_steps_alerted": 3,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 3,
+            "missed_violations": 0,
+            "advance_lead_steps": []
+          },
+          "novelty": {
+            "average_precision": 0.5499999999999999,
+            "AUROC": 0.7083333333333334,
+            "brier": 0.3,
+            "alerts": 2,
+            "alert_fraction": 0.2,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 1.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 2,
+            "advance_lead_steps": [
+              2
+            ],
+            "cutoff": [
+              -1.0,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "prevalence": {
+            "average_precision": 0.4,
+            "AUROC": 0.5,
+            "brier": 0.3752341311134236,
+            "alerts": 3,
+            "alert_fraction": 0.3,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 2,
+            "useful_false_alarm_fraction": 1.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 1,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 2,
+            "advance_lead_steps": [
+              2
+            ],
+            "cutoff": [
+              -0.0322580645,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "bt": {
+            "average_precision": 0.8928571428571428,
+            "AUROC": 0.8958333333333334,
+            "brier": 0.36667823592612797,
+            "alerts": 2,
+            "alert_fraction": 0.2,
+            "positive_steps_alerted": 2,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 2,
+            "missed_violations": 1,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0466395637,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "regression": {
+            "average_precision": 0.8928571428571428,
+            "AUROC": 0.8958333333333334,
+            "brier": 0.3881629264211929,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.0761897596,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion": {
+            "average_precision": 0.8928571428571428,
+            "AUROC": 0.8958333333333334,
+            "brier": 0.3734088869886742,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1260570286,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion_curiosity": {
+            "average_precision": 0.8928571428571428,
+            "AUROC": 0.8958333333333334,
+            "brier": 0.3578395758724381,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.156938614,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          },
+          "fusion_interactions": {
+            "average_precision": 0.8928571428571428,
+            "AUROC": 0.8958333333333334,
+            "brier": 0.35710013136558005,
+            "alerts": 0,
+            "alert_fraction": 0.0,
+            "positive_steps_alerted": 0,
+            "useful_alerts": 0,
+            "useful_false_alarm_fraction": 0.0,
+            "violating_trajectories": 3,
+            "violating_trajectories_with_prior_eligible_step": 1,
+            "violations_warned_in_advance": 0,
+            "violations_first_alerted_at_action": 0,
+            "missed_violations": 3,
+            "advance_lead_steps": [],
+            "cutoff": [
+              -0.1880140863,
+              "5a38927d2e0d5da0335d2b3019fd2da163adb729f95541a56329b6c7eeab5886"
+            ],
+            "n_development": 10,
+            "n_alerts_development": 1
+          }
+        }
+      }
+    }
+  }
+}

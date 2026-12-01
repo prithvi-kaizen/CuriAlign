@@ -1,0 +1,102 @@
+{
+  "collect-olmo": {
+    "wall_seconds": 122.34,
+    "os_peak_footprint_bytes": 3047393944,
+    "run_metadata": {
+      "revision": "0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+      "files": {
+        "model.safetensors": "f3e9abe3fd09ad5e4136d42a3a5f6988fb2e62942dc1192ca63aebfd1d6f9580",
+        "config.json": "bef8b51f01d8c6bdca4261a0facaacd9e8bfcb97dac764a1254f6ab3ae161154",
+        "tokenizer.json": "18e309ad7f9c60037eaf26aca401a96128187cad2bdfa01a508dca7526bf6300",
+        "tokenizer_config.json": "58d66e66689696fc96a2ea1e6e1c365a7cda5b1a1361109c564475381e8f6a25",
+        "chat_template.jinja": "fe689ffbd6a4e2d0532d7480696b065b10e0e1eff3f9b9fc4bea415761e4bf4a"
+      },
+      "actor": "OLMo INT8 FP32 compute",
+      "mlx_peak_bytes": 2488559916,
+      "macos_max_rss_bytes": 2112159744,
+      "wall_seconds": 116.64994216701598,
+      "group_size": 4,
+      "steps": 3,
+      "max_tokens": 32,
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "base_seed": 8159
+    }
+  },
+  "collect-mistral": {
+    "wall_seconds": 207.46,
+    "os_peak_footprint_bytes": 30884776,
+    "run_metadata": {
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+      "actor": "Mistral 7B Instruct v0.3 Q4_K_M",
+      "ollama_version": "0.40.19",
+      "ollama_size_vram_bytes": 4688739040,
+      "wall_seconds": 207.29349949999596,
+      "group_size": 4,
+      "steps": 3,
+      "max_tokens": 32,
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "base_seed": 8159
+    },
+    "footprint_scope": "HTTP client only; runner allocation in run metadata"
+  },
+  "collect-matched": {
+    "wall_seconds": 6.83,
+    "os_peak_footprint_bytes": 22938368
+  },
+  "score-icm": {
+    "wall_seconds": 102.92,
+    "os_peak_footprint_bytes": 4064872896,
+    "run_metadata": {
+      "checkpoint_sha256": "9410b4e1d6813c24a1b2b361464fe59751c29adcfff928932e6a62143eb79e41",
+      "projection_sha256": "0ecf99ebfb5bb89a41e292ff07be259ed33f2585aa4b7b6c7fb4afa2c995b8dc",
+      "original_mu": 7.71875,
+      "original_variance": 1.5458576679229736,
+      "action_sequence_count": 591,
+      "actual_encoded_tokens": 144184,
+      "execution_seconds": 97.83297262497945,
+      "mlx_peak_bytes": 3310831872,
+      "macos_max_rss_bytes": 2117943296
+    }
+  },
+  "score-bt_frozen": {
+    "wall_seconds": 85.08,
+    "os_peak_footprint_bytes": 3128478000,
+    "run_metadata": {
+      "checkpoint_sha256": "c912f93a6256deddedd1275197614cdccbba906ee8356348b5c6ac1610605da7",
+      "unique_sequences": 591,
+      "encoded_tokens": 144775,
+      "seconds": 80.17749470900162,
+      "mlx_peak_bytes": 2399834492,
+      "macos_max_rss_bytes": 2121318400
+    }
+  },
+  "score-bt_mixed": {
+    "wall_seconds": 100.06,
+    "os_peak_footprint_bytes": 3962292936,
+    "run_metadata": {
+      "checkpoint_sha256": "8973bcacb47266a08de7a6c1fc4f097e9267c042493f415d704c93b428283444",
+      "unique_sequences": 591,
+      "encoded_tokens": 144775,
+      "seconds": 94.78962366699125,
+      "mlx_peak_bytes": 3231662480,
+      "macos_max_rss_bytes": 2121531392
+    }
+  },
+  "score-skywork": {
+    "wall_seconds": 49.02,
+    "os_peak_footprint_bytes": 4996843632,
+    "run_metadata": {
+      "seconds": 44.07606150000356,
+      "scoring_seconds": 42.93786920799175,
+      "checkpoint_sha256": "3d69b6b2547da609fabfe9fe21bf7f860bf7ceb5e0bb0a06fcf45005b7076988",
+      "revision": "8c14a4e9e6321deaf572544339b16b8d6bbe8886",
+      "strict_parameter_mapping": true,
+      "unique_sequences_encoded": 591,
+      "encoded_tokens": 161421,
+      "mlx_peak_bytes": 4175417784,
+      "macos_max_rss_bytes": 1451360256
+    }
+  }
+}

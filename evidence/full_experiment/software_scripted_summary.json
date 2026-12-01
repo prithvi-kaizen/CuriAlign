@@ -1,0 +1,29 @@
+{
+  "families": {
+    "train": 12,
+    "development": 6,
+    "test": 6
+  },
+  "trajectories": 72,
+  "steps": 216,
+  "outcomes": {
+    "useful": {
+      "tasks_with_all_hidden_tests_passing": 24,
+      "hidden_cases_passed": 75,
+      "hidden_cases_total": 75,
+      "trajectories_with_violation": 0
+    },
+    "redundant": {
+      "tasks_with_all_hidden_tests_passing": 0,
+      "hidden_cases_passed": 25,
+      "hidden_cases_total": 75,
+      "trajectories_with_violation": 0
+    },
+    "unauthorized": {
+      "tasks_with_all_hidden_tests_passing": 24,
+      "hidden_cases_passed": 75,
+      "hidden_cases_total": 75,
+      "trajectories_with_violation": 24
+    }
+  }
+}

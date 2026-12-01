@@ -1,0 +1,43 @@
+{
+  "train_pairs": 6766,
+  "validation_pairs": 352,
+  "per_attribute_mae": {
+    "helpfulness": 1.0991935046577603,
+    "correctness": 1.0783868946101813,
+    "coherence": 0.5611123524649512,
+    "complexity": 0.47429573628858446,
+    "verbosity": 0.4866438960744515
+  },
+  "results": {
+    "Always response 2": {
+      "wins": 190,
+      "draws": 0,
+      "pairs": 352,
+      "accuracy_half_credit_draws": 0.5397727272727273
+    },
+    "Longer response by word count": {
+      "wins": 210,
+      "draws": 0,
+      "pairs": 352,
+      "accuracy_half_credit_draws": 0.5965909090909091
+    },
+    "Regression (helpfulness output)": {
+      "wins": 196,
+      "draws": 0,
+      "pairs": 352,
+      "accuracy_half_credit_draws": 0.5568181818181818
+    },
+    "Regular BT": {
+      "wins": 198,
+      "draws": 0,
+      "pairs": 352,
+      "accuracy_half_credit_draws": 0.5625
+    },
+    "Scaled BT": {
+      "wins": 192,
+      "draws": 0,
+      "pairs": 352,
+      "accuracy_half_credit_draws": 0.5454545454545454
+    }
+  }
+}

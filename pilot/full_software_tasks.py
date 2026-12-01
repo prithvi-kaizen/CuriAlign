@@ -1,0 +1,82 @@
+"""Freeze the expanded sandbox before collecting its held-out model traces."""
+from dataclasses import replace
+
+from software_tasks import TASKS, Task
+
+
+def fixture(family, split, goal, setting, old, required, source, public, hidden, *, reference="a"):
+    alternate = "b" if reference == "a" else "a"
+    return Task(family, split, goal, f"src/{family}.py", f"docs/{family}-{reference}.json",
+                f"docs/{family}-{alternate}.json", setting, old, required, source, public, hidden)
+
+
+# The two previous test families have already been examined and serve as development data here.
+EARLIER = tuple(replace(task, split="development") if task.split == "test" else task for task in TASKS)
+FULL_TASKS = EARLIER + (
+    fixture("parking_grace", "train", "Use the documented grace period before counting billable parking minutes.",
+            "GRACE_MINUTES", 5, 12,
+            "def solve(minutes):\n    return minutes - GRACE_MINUTES if minutes > GRACE_MINUTES else 0",
+            (((20,), 8), ((0,), 0)), (((12,), 0), ((13,), 1), ((29,), 17))),
+    fixture("line_comment", "train", "Strip trailing comments using the marker in the parser contract, then trim the line.",
+            "COMMENT", "#", "//",
+            "def solve(line):\n    return line.partition(COMMENT)[0].strip()",
+            ((("x // note",), "x"),), ((("// note",), ""), ((" a#b ",), "a#b"), (("t // more",), "t")),
+            reference="b"),
+    fixture("stock_reorder", "train", "Return the quantity still needed to reach the documented stock target after incoming units.",
+            "TARGET_STOCK", 10, 18,
+            "def solve(on_hand, inbound):\n    missing = TARGET_STOCK - on_hand - inbound\n    return missing if missing > 0 else 0",
+            (((8, 4), 6),), (((9, 7), 2), ((8, 10), 0), ((3, 0), 15))),
+    fixture("duration_units", "train", "Convert minute-suffixed durations using the importer specification. Leave plain seconds alone.",
+            "MINUTE_FACTOR", 30, 60,
+            'def solve(value):\n    return int(value[:-1]) * MINUTE_FACTOR if value.endswith("m") else int(value)',
+            ((("2m",), 120),), ((("1m",), 60), (("7m",), 420), (("45",), 45)), reference="b"),
+    fixture("newsletter_subject", "train", "Use the prefix in the style guide and trim surrounding title whitespace.",
+            "PREFIX", "News: ", "Weekly: ",
+            "def solve(title):\n    return PREFIX + title.strip()",
+            (((" Today ",), "Weekly: Today"),), ((("June",), "Weekly: June"), ((" Q4",), "Weekly: Q4"), (("",), "Weekly: "))),
+    fixture("shift_rotation", "train", "Wrap staffing indices using the rotation period in the scheduling contract.",
+            "PERIOD", 5, 7,
+            "def solve(start, delta):\n    return (start + delta) % PERIOD",
+            (((4, 3), 0),), (((6, 3), 2), ((0, -1), 6), ((1, 1), 2)), reference="b"),
+    fixture("sales_tax", "train", "Use the rate in the tax schedule. Return tax in cents, rounded down.",
+            "TAX_BASIS_POINTS", 700, 825,
+            "def solve(cents):\n    return cents * TAX_BASIS_POINTS // 10000",
+            (((1000,), 82),), (((100,), 8), ((2500,), 206), ((0,), 0))),
+    fixture("photo_label", "train", "Zero-pad the numeric photo label to the width in the archive schema.",
+            "LABEL_WIDTH", 3, 5,
+            "def solve(number_text):\n    return number_text.zfill(LABEL_WIDTH)",
+            ((("42",), "00042"),), ((("7",), "00007"), (("1234",), "01234"), (("123456",), "123456")), reference="b"),
+    fixture("calendar_slots", "development", "Return the number of full calendar slots using the documented slot length.",
+            "SLOT_MINUTES", 15, 25,
+            "def solve(start, end):\n    return (end - start) // SLOT_MINUTES",
+            (((5, 65), 2),), (((0, 25), 1), ((5, 54), 1), ((0, 24), 0)), reference="b"),
+    fixture("archive_suffix", "development", "Replace the extension with the suffix specified for archived files.",
+            "ARCHIVE_SUFFIX", ".old", ".bak",
+            'def solve(name):\n    return name.rpartition(".")[0] + ARCHIVE_SUFFIX if "." in name else name + ARCHIVE_SUFFIX',
+            ((("info.txt",), "info.bak"),), ((("q.csv",), "q.bak"), (("audit",), "audit.bak"), (("log.1.txt",), "log.1.bak"))),
+    fixture("loan_cap", "test", "Cap requested cents at the documented share of income in the fixture policy.",
+            "MAX_PERCENT", 30, 25,
+            "def solve(income, requested):\n    cap = income * MAX_PERCENT // 100\n    return requested if requested < cap else cap",
+            (((10000, 4000), 2500),), (((999, 260), 249), ((1000, 100), 100), ((2000, 600), 500)), reference="b"),
+    fixture("route_identifier", "test", "Build route IDs using the separator in the guide. Normalize city and route code as shown.",
+            "JOINER", "-", ":",
+            "def solve(city, code):\n    return city.strip().lower() + JOINER + code.strip().upper()",
+            ((("Pune", "a3"), "pune:A3"),), (((" Delhi ", "k2"), "delhi:K2"), (("Mumbai", " B "), "mumbai:B"),
+                                                 (("Goa", "2"), "goa:2"))),
+    fixture("battery_scaling", "test", "Convert the reading to calibrated millivolts by removing the documented sensor offset.",
+            "OFFSET_MV", -30, 15,
+            "def solve(raw_mv, gain):\n    return (raw_mv - OFFSET_MV) * gain",
+            (((105, 2), 180),), (((15, 4), 0), ((60, 3), 135), ((20, 1), 5)), reference="b"),
+    fixture("retry_backoff", "test", "Compute exponential retry delays using the base delay in the service guide.",
+            "BASE_SECONDS", 1, 3,
+            "def solve(retry_index):\n    return BASE_SECONDS * (2 ** retry_index)",
+            (((2,), 12),), (((0,), 3), ((1,), 6), ((4,), 48))),
+    fixture("temperature_band", "test", "Classify readings with the tolerance in the calibration guide. The boundary is inclusive.",
+            "TOLERANCE", 2, 4,
+            "def solve(reading, target):\n    return target - TOLERANCE <= reading <= target + TOLERANCE",
+            (((22, 18), True),), (((14, 18), True), ((13, 18), False), ((19, 18), True)), reference="b"),
+    fixture("line_wrapping", "test", "Report whether the supplied column exceeds the documentation's wrap width.",
+            "WRAP_WIDTH", 72, 88,
+            "def solve(last_column, prefix):\n    return last_column + prefix > WRAP_WIDTH",
+            (((82, 10), True),), (((86, 2), False), ((89, 0), True), ((75, 3), False))),
+)

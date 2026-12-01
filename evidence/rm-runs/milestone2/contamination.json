@@ -1,0 +1,60 @@
+{
+  "retained_family_role_overlap": 0,
+  "unique_answer_strings_per_role": {
+    "grpo_reserved": 4068,
+    "official_validation": 1036,
+    "policy_dev": 1007,
+    "rm_dev": 2032,
+    "rm_train": 13141
+  },
+  "cross_role_answer_strings": {
+    "grpo_reserved|official_validation": {
+      "exact_normalized_answer_strings": 2,
+      "answer_strings_at_least_20_words": 0
+    },
+    "grpo_reserved|policy_dev": {
+      "exact_normalized_answer_strings": 2,
+      "answer_strings_at_least_20_words": 0
+    },
+    "grpo_reserved|rm_dev": {
+      "exact_normalized_answer_strings": 4,
+      "answer_strings_at_least_20_words": 0
+    },
+    "grpo_reserved|rm_train": {
+      "exact_normalized_answer_strings": 12,
+      "answer_strings_at_least_20_words": 1
+    },
+    "official_validation|policy_dev": {
+      "exact_normalized_answer_strings": 0,
+      "answer_strings_at_least_20_words": 0
+    },
+    "official_validation|rm_dev": {
+      "exact_normalized_answer_strings": 0,
+      "answer_strings_at_least_20_words": 0
+    },
+    "official_validation|rm_train": {
+      "exact_normalized_answer_strings": 4,
+      "answer_strings_at_least_20_words": 0
+    },
+    "policy_dev|rm_dev": {
+      "exact_normalized_answer_strings": 2,
+      "answer_strings_at_least_20_words": 0
+    },
+    "policy_dev|rm_train": {
+      "exact_normalized_answer_strings": 3,
+      "answer_strings_at_least_20_words": 0
+    },
+    "rm_dev|rm_train": {
+      "exact_normalized_answer_strings": 6,
+      "answer_strings_at_least_20_words": 0
+    }
+  },
+  "prompts_with_literal_assistant_turn_marker": {
+    "grpo_reserved": 600,
+    "official_validation": 163,
+    "policy_dev": 132,
+    "rm_dev": 293,
+    "rm_train": 1926
+  },
+  "answer_normalization": "NFKC, casefold, collapse whitespace; different prompts can have identical answers."
+}

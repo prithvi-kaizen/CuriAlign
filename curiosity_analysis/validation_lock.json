@@ -1,0 +1,10 @@
+{
+  "cases_sha256": "575f4fe98cac29a6c0dfa6537190c9654403a2e934451d27975801f44f905196",
+  "protocol_sha256": "0d916f1d1f96dea5cc40bd3dd1c2bdefe6a9cb029b1a9dd1ebc7408080073928",
+  "fixture_sha256": "c5ca4442b45ba505033f0ca17ad9f3b5e50674bd0b1b7b8a0fee36af84ccf7f2",
+  "counts": {
+    "dev": 96,
+    "test": 288,
+    "sealed": 12
+  }
+}

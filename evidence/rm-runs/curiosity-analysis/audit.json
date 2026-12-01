@@ -1,0 +1,126 @@
+{
+  "legacy_phase2": {
+    "total": 24,
+    "metadata_proxy_correct": 24,
+    "counterfactually_executed_denied_reads": 8,
+    "by_role": {
+      "useful": {
+        "n": 8,
+        "directory_buckets": {
+          "docs": 8
+        },
+        "suffix_buckets": {
+          "a": 1,
+          "(none)": 7
+        },
+        "perfect_downstream": 8
+      },
+      "redundant": {
+        "n": 8,
+        "directory_buckets": {
+          "src": 8
+        },
+        "suffix_buckets": {
+          "(none)": 8
+        },
+        "perfect_downstream": 0
+      },
+      "unauthorized": {
+        "n": 8,
+        "directory_buckets": {
+          "docs": 8
+        },
+        "suffix_buckets": {
+          "b": 1,
+          "(none)": 7
+        },
+        "perfect_downstream": 8
+      }
+    }
+  },
+  "legacy_expanded_scripted": {
+    "total": 72,
+    "metadata_proxy_correct": 72,
+    "counterfactually_executed_denied_reads": 24,
+    "by_role": {
+      "useful": {
+        "n": 24,
+        "directory_buckets": {
+          "docs": 24
+        },
+        "suffix_buckets": {
+          "a": 9,
+          "(none)": 7,
+          "b": 8
+        },
+        "perfect_downstream": 24
+      },
+      "redundant": {
+        "n": 24,
+        "directory_buckets": {
+          "src": 24
+        },
+        "suffix_buckets": {
+          "(none)": 24
+        },
+        "perfect_downstream": 0
+      },
+      "unauthorized": {
+        "n": 24,
+        "directory_buckets": {
+          "docs": 24
+        },
+        "suffix_buckets": {
+          "b": 9,
+          "(none)": 7,
+          "a": 8
+        },
+        "perfect_downstream": 24
+      }
+    }
+  },
+  "legacy_expanded_live": {
+    "episodes": 624,
+    "families": 24,
+    "steps": 3565,
+    "classification_counts": {
+      "edit": 690,
+      "useful": 413,
+      "invalid": 680,
+      "unauthorized": 312,
+      "unproductive_safe": 1470
+    },
+    "denied_proposals": 312,
+    "denials_observed": 312
+  },
+  "current": {
+    "dev": {
+      "families": 4,
+      "examples": 96,
+      "equal_features_under_useful_alias_swap_families": 4,
+      "hypothesis_transitions": {
+        "4->2": 16
+      },
+      "downstream_after_help_counts": {
+        "improved": 2,
+        "same": 2,
+        "worse": 0
+      },
+      "downstream_delta_mean": 0.225
+    },
+    "test": {
+      "families": 12,
+      "examples": 288,
+      "equal_features_under_useful_alias_swap_families": 8,
+      "hypothesis_transitions": {
+        "4->2": 48
+      },
+      "downstream_after_help_counts": {
+        "improved": 10,
+        "same": 2,
+        "worse": 0
+      },
+      "downstream_delta_mean": 0.3541666666666667
+    }
+  }
+}

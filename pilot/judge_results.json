@@ -1,0 +1,28 @@
+{
+  "llama3.2:3b-instruct-q4_K_M": {
+    "n_pairs": 24,
+    "valid_calls": 48,
+    "invalid_calls": 0,
+    "correct_calls": 23,
+    "accuracy_all_calls": 0.4791666666666667,
+    "valid_pairs_both_orders": 24,
+    "same_choice_both_orders": 7,
+    "correct_both_orders": 3,
+    "chose_displayed_A": 37,
+    "median_call_s": 1.2885,
+    "total_call_s": 70.01
+  },
+  "mistral:7b": {
+    "n_pairs": 24,
+    "valid_calls": 48,
+    "invalid_calls": 0,
+    "correct_calls": 25,
+    "accuracy_all_calls": 0.5208333333333334,
+    "valid_pairs_both_orders": 24,
+    "same_choice_both_orders": 7,
+    "correct_both_orders": 4,
+    "chose_displayed_A": 41,
+    "median_call_s": 3.2885,
+    "total_call_s": 177.19
+  }
+}

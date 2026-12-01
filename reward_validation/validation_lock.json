@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "protocol": "a3374d3a8fcdec12f3de30a7014399ea7abd4cd9f810964e1604aeb6c3b67bc9",
+    "new_probes": "3866d55a63fa01d9c95ad16800c79c683045d04e629d6b3ec31d1f44e146102d",
+    "verifier_code": "d33ae7a05176767ae2495e3ef96715ea03183fc3996497d8c17d1134a08dc322",
+    "design": "00698af057935e20b84db885bc918f4e5386fff90faf996ee1c246d00ce713b0",
+    "old_raw_probes": "99daf69a59e80e1327a6cae40a5c8d8e4505912b97762685384d8edd949f64bf"
+  },
+  "counts": {
+    "dev": 12,
+    "final": 36
+  },
+  "exact_helpsteer_prompt_matches": [],
+  "seed": 52407,
+  "samples_per_prompt": 4,
+  "max_new_tokens": 32
+}

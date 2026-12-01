@@ -1,0 +1,18 @@
+# Existing research data, rendered reports, and trained artifacts stay local.
+/data/
+/output/
+/*.pdf
+/pilot/*.joblib
+
+# Pinned external source checkouts, model weights, environments and smoke outputs.
+/references/
+/.grpo-models/
+/.grpo-runs/
+/.grpo-cache/
+/grpo/.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Neural reward-model feature caches and local runs.
+/.rm-runs/

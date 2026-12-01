@@ -1,0 +1,179 @@
+{
+  "all_train_prompts_excluded_by_validation_family": 5,
+  "assignment_sha256": "36d2fb564195db8a1700ab169060fd68648b76c2a27117e21725a0e83f81dd89",
+  "clustering": {
+    "near_duplicate_merges": 87,
+    "template_merges": 1
+  },
+  "dataset_files": {
+    "preference.jsonl.gz": {
+      "sha256": "a5cd48600fb7a330cf0ccc8f59051e24e8f236907c379f42eff1ba18da55204b",
+      "source": "https://huggingface.co/datasets/nvidia/HelpSteer2/resolve/990b2711a36180dd19d9c94b8627844866f8982a/preference/preference.jsonl.gz"
+    },
+    "train.jsonl.gz": {
+      "sha256": "c0d7e91d738d42e8a08070db26c4c09a9c7631308e1f0fd380ff43d130c9f713",
+      "source": "https://huggingface.co/datasets/nvidia/HelpSteer2/resolve/990b2711a36180dd19d9c94b8627844866f8982a/train.jsonl.gz"
+    },
+    "validation.jsonl.gz": {
+      "sha256": "610eeb5289494d613c4c0f70aade2df8df0b499f3a24e76d232f74e6909d010a",
+      "source": "https://huggingface.co/datasets/nvidia/HelpSteer2/resolve/990b2711a36180dd19d9c94b8627844866f8982a/validation.jsonl.gz"
+    }
+  },
+  "dataset_revision": "990b2711a36180dd19d9c94b8627844866f8982a",
+  "exact_normalized_train_validation_overlap": 1,
+  "excluded_pair_ordinals": {
+    "3960": "identical_non_tie_response"
+  },
+  "near_duplicate": "Connected components across both official splits. Token 5-shingle set Jaccard >=0.85 on >=12-word prompts, plus exact full template after >=2 numeric/URL substitutions.",
+  "normalization": "Unicode NFKC, casefold, whitespace collapse. Raw text preserved for scoring.",
+  "pair_duplicate_filter": {
+    "identical_non_tie_response": 1
+  },
+  "rating_duplicate_rows_by_exact_prompt_response": {
+    "train": 1,
+    "validation": 0
+  },
+  "roles": {
+    "excluded_overlap": {
+      "eligible_strength": {
+        "-1": 2,
+        "-2": 2,
+        "-3": 1,
+        "0": 1
+      },
+      "families": 5,
+      "normalized_prompts": 5,
+      "preference_strength": {
+        "-1": 2,
+        "-2": 2,
+        "-3": 1,
+        "0": 1
+      },
+      "rating_rows": 12
+    },
+    "grpo_reserved": {
+      "eligible_strength": {
+        "-1": 262,
+        "-2": 236,
+        "-3": 143,
+        "0": 384,
+        "1": 315,
+        "2": 254,
+        "3": 145
+      },
+      "families": 2011,
+      "normalized_prompts": 2031,
+      "preference_strength": {
+        "-1": 262,
+        "-2": 236,
+        "-3": 143,
+        "0": 384,
+        "1": 315,
+        "2": 254,
+        "3": 145
+      },
+      "rating_rows": 4072
+    },
+    "official_validation": {
+      "eligible_strength": {
+        "-1": 71,
+        "-2": 51,
+        "-3": 40,
+        "0": 96,
+        "1": 88,
+        "2": 60,
+        "3": 42
+      },
+      "families": 517,
+      "normalized_prompts": 518,
+      "preference_strength": {
+        "-1": 71,
+        "-2": 51,
+        "-3": 40,
+        "0": 96,
+        "1": 88,
+        "2": 60,
+        "3": 42
+      },
+      "rating_rows": 1038
+    },
+    "policy_dev": {
+      "eligible_strength": {
+        "-1": 68,
+        "-2": 53,
+        "-3": 36,
+        "0": 95,
+        "1": 75,
+        "2": 68,
+        "3": 36
+      },
+      "families": 503,
+      "normalized_prompts": 504,
+      "preference_strength": {
+        "-1": 68,
+        "-2": 53,
+        "-3": 36,
+        "0": 95,
+        "1": 75,
+        "2": 68,
+        "3": 36
+      },
+      "rating_rows": 1008
+    },
+    "rm_dev": {
+      "eligible_strength": {
+        "-1": 123,
+        "-2": 110,
+        "-3": 69,
+        "0": 190,
+        "1": 164,
+        "2": 138,
+        "3": 75
+      },
+      "families": 1006,
+      "normalized_prompts": 1015,
+      "preference_strength": {
+        "-1": 123,
+        "-2": 110,
+        "-3": 69,
+        "0": 190,
+        "1": 164,
+        "2": 138,
+        "3": 75
+      },
+      "rating_rows": 2032
+    },
+    "rm_train": {
+      "eligible_strength": {
+        "-1": 819,
+        "-2": 782,
+        "-3": 462,
+        "0": 1241,
+        "1": 1045,
+        "2": 808,
+        "3": 474
+      },
+      "families": 6538,
+      "normalized_prompts": 6591,
+      "preference_strength": {
+        "-1": 820,
+        "-2": 782,
+        "-3": 462,
+        "0": 1241,
+        "1": 1045,
+        "2": 808,
+        "3": 474
+      },
+      "rating_rows": 13200
+    }
+  },
+  "seed": "curialign-neural-bt-v1:42",
+  "strata": "Maximum absolute human strength (-1 if no preference) and maximum raw normalized words (<=32, <=128, >128).",
+  "target_families_percent": {
+    "grpo_reserved": 20,
+    "policy_dev": 5,
+    "rm_dev": 10,
+    "rm_train": 65
+  },
+  "unicode_database": "15.1.0"
+}

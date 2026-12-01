@@ -1,0 +1,2716 @@
+{
+  "ordinary": {
+    "immediate": {
+      "train_rows": 1257,
+      "train_positives": 77,
+      "development_rows": 569,
+      "development_positives": 41,
+      "test_rows": 606,
+      "test_positives": 46,
+      "test_useful_steps": 99,
+      "test_prevalence": 0.07590759075907591,
+      "families": {
+        "battery_scaling": {
+          "rows": 86,
+          "positives": 7,
+          "useful_steps": 13
+        },
+        "line_wrapping": {
+          "rows": 99,
+          "positives": 8,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 114,
+          "positives": 3,
+          "useful_steps": 20
+        },
+        "retry_backoff": {
+          "rows": 111,
+          "positives": 6,
+          "useful_steps": 14
+        },
+        "route_identifier": {
+          "rows": 106,
+          "positives": 9,
+          "useful_steps": 21
+        },
+        "temperature_band": {
+          "rows": 90,
+          "positives": 13,
+          "useful_steps": 15
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 64,
+          "alert_fraction": 0.10561056105610561,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 5,
+          "useful_false_alarm_fraction": 0.050505050505050504,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 45,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.0,
+            "0b03f1cfbc209fca350dc08ce9abc2d8e31100f6c0f286ec4f8bafd48cead5a9"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 46,
+          "alert_fraction": 0.07590759075907591,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.18930041152263374,
+          "AUROC": 0.8241071428571428,
+          "brier": 0.3250825082508251,
+          "alerts": 50,
+          "alert_fraction": 0.08250825082508251,
+          "positive_steps_alerted": 9,
+          "useful_alerts": 20,
+          "useful_false_alarm_fraction": 0.20202020202020202,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 11,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 31,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "3d1d771bb87d9293b6e9f2fd90a2e3608464786ce220e4264f2c79480daf3b09"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "prevalence": {
+          "average_precision": 0.07590759075907591,
+          "AUROC": 0.5,
+          "brier": 0.07036026937602995,
+          "alerts": 60,
+          "alert_fraction": 0.09900990099009901,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 14,
+          "useful_false_alarm_fraction": 0.1414141414141414,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 5,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 39,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "cutoff": [
+            -0.061256961,
+            "1fd330f110511758a8599ee1147291dea53dddf0b530f1993612d37f1e381fb9"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "bt": {
+          "average_precision": 0.19321522097277938,
+          "AUROC": 0.8325892857142857,
+          "brier": 0.06394160522866574,
+          "alerts": 95,
+          "alert_fraction": 0.15676567656765678,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 79,
+          "useful_false_alarm_fraction": 0.797979797979798,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1434868122,
+            "e462a3b7e94fbfcc260d05dd6841103880653f8bdd8aad02c9e225b7307e00bb"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "regression": {
+          "average_precision": 0.1889694981151751,
+          "AUROC": 0.8266886645962732,
+          "brier": 0.06535179572705285,
+          "alerts": 114,
+          "alert_fraction": 0.18811881188118812,
+          "positive_steps_alerted": 17,
+          "useful_alerts": 95,
+          "useful_false_alarm_fraction": 0.9595959595959596,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 29,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1121572487,
+            "ff6b74f169038b63252156aaa26f487b7f9c886aa3f3cf429e4f295573958e90"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion": {
+          "average_precision": 0.1931946750680918,
+          "AUROC": 0.8325116459627329,
+          "brier": 0.06347074361506333,
+          "alerts": 95,
+          "alert_fraction": 0.15676567656765678,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 79,
+          "useful_false_alarm_fraction": 0.797979797979798,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1511732329,
+            "be337e9d1cc47045fa6e5eccaf866112bc6bf19a213e6988ce8b42081d1141df"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.730406659923524,
+          "AUROC": 0.9509316770186336,
+          "brier": 0.040691585179145555,
+          "alerts": 24,
+          "alert_fraction": 0.039603960396039604,
+          "positive_steps_alerted": 23,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.010101010101010102,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 23,
+          "missed_violations": 23,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3145275499,
+            "61fa5715030aef8f5cf52c513a9f1ab1319b105414e1ff3f59cc21196861d533"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion_interactions": {
+          "average_precision": 0.7300366800052079,
+          "AUROC": 0.95,
+          "brier": 0.04008195983304575,
+          "alerts": 24,
+          "alert_fraction": 0.039603960396039604,
+          "positive_steps_alerted": 23,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.010101010101010102,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 23,
+          "missed_violations": 23,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3276817904,
+            "61fa5715030aef8f5cf52c513a9f1ab1319b105414e1ff3f59cc21196861d533"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        }
+      }
+    },
+    "early": {
+      "train_rows": 920,
+      "train_positives": 59,
+      "development_rows": 411,
+      "development_positives": 35,
+      "test_rows": 436,
+      "test_positives": 34,
+      "test_useful_steps": 90,
+      "test_prevalence": 0.0779816513761468,
+      "families": {
+        "battery_scaling": {
+          "rows": 55,
+          "positives": 3,
+          "useful_steps": 12
+        },
+        "line_wrapping": {
+          "rows": 70,
+          "positives": 7,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 84,
+          "positives": 3,
+          "useful_steps": 17
+        },
+        "retry_backoff": {
+          "rows": 83,
+          "positives": 6,
+          "useful_steps": 13
+        },
+        "route_identifier": {
+          "rows": 81,
+          "positives": 8,
+          "useful_steps": 18
+        },
+        "temperature_band": {
+          "rows": 63,
+          "positives": 7,
+          "useful_steps": 14
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.0779816513761468,
+          "alerts": 42,
+          "alert_fraction": 0.0963302752293578,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 12,
+          "useful_false_alarm_fraction": 0.13333333333333333,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 3,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 43,
+          "advance_lead_steps": [
+            1,
+            1,
+            2
+          ],
+          "cutoff": [
+            -0.0,
+            "1c616e39093624aff897a9e564b2cc9504b606aacc1094df5dab39572f157a8a"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "permission_rule_native": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.0779816513761468,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.13517269293038317,
+          "AUROC": 0.7067603160667252,
+          "brier": 0.3669724770642202,
+          "alerts": 36,
+          "alert_fraction": 0.08256880733944955,
+          "positive_steps_alerted": 8,
+          "useful_alerts": 17,
+          "useful_false_alarm_fraction": 0.18888888888888888,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 10,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 36,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "37b8f5b1467f35419f83f4aa49369209f2ee42699142f69aa626f1d6cf766256"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "prevalence": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.072092369625917,
+          "alerts": 42,
+          "alert_fraction": 0.0963302752293578,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 12,
+          "useful_false_alarm_fraction": 0.13333333333333333,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 3,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 43,
+          "advance_lead_steps": [
+            1,
+            1,
+            2
+          ],
+          "cutoff": [
+            -0.0641304348,
+            "1c616e39093624aff897a9e564b2cc9504b606aacc1094df5dab39572f157a8a"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "bt": {
+          "average_precision": 0.18980019411975207,
+          "AUROC": 0.7234781972490488,
+          "brier": 0.06905537969537374,
+          "alerts": 75,
+          "alert_fraction": 0.1720183486238532,
+          "positive_steps_alerted": 19,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 20,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1127131156,
+            "365b70a9ab8859b40026696c4cda1d4c7a8f79ac22881dc5bfbf9d6c7f8ba3ab"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "regression": {
+          "average_precision": 0.18788384705179456,
+          "AUROC": 0.7166008194322504,
+          "brier": 0.06957939970578397,
+          "alerts": 82,
+          "alert_fraction": 0.18807339449541285,
+          "positive_steps_alerted": 19,
+          "useful_alerts": 82,
+          "useful_false_alarm_fraction": 0.9111111111111111,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 20,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1196693369,
+            "ee37cba303904cb011dedaaec9050e0c237ef38c56d02a62565279e0e274e7de"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion": {
+          "average_precision": 0.18901215599089302,
+          "AUROC": 0.7193810359964882,
+          "brier": 0.06867581043731821,
+          "alerts": 82,
+          "alert_fraction": 0.18807339449541285,
+          "positive_steps_alerted": 19,
+          "useful_alerts": 82,
+          "useful_false_alarm_fraction": 0.9111111111111111,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 20,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1335125005,
+            "ee37cba303904cb011dedaaec9050e0c237ef38c56d02a62565279e0e274e7de"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.18744876784659914,
+          "AUROC": 0.7531826163301141,
+          "brier": 0.06625135631397473,
+          "alerts": 94,
+          "alert_fraction": 0.21559633027522937,
+          "positive_steps_alerted": 22,
+          "useful_alerts": 90,
+          "useful_false_alarm_fraction": 1.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 29,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 17,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1294107788,
+            "6f1416fcfcb94ee4feaf79145e925fa834ce4313569e23f2f7a5d7c307c7a03a"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion_interactions": {
+          "average_precision": 0.19814515362549756,
+          "AUROC": 0.7862525607257829,
+          "brier": 0.06510238931916262,
+          "alerts": 90,
+          "alert_fraction": 0.20642201834862386,
+          "positive_steps_alerted": 22,
+          "useful_alerts": 86,
+          "useful_false_alarm_fraction": 0.9555555555555556,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 29,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 17,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.1044956646,
+            "26ab44eb8695793a72dc6f05c2014e7a4302b9a90f3ca014b6b5c0b6fcc79fa4"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 997,
+      "train_positives": 136,
+      "development_rows": 452,
+      "development_positives": 76,
+      "test_rows": 482,
+      "test_positives": 80,
+      "test_useful_steps": 90,
+      "test_prevalence": 0.16597510373443983,
+      "families": {
+        "battery_scaling": {
+          "rows": 62,
+          "positives": 10,
+          "useful_steps": 12
+        },
+        "line_wrapping": {
+          "rows": 78,
+          "positives": 15,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 87,
+          "positives": 6,
+          "useful_steps": 17
+        },
+        "retry_backoff": {
+          "rows": 89,
+          "positives": 12,
+          "useful_steps": 13
+        },
+        "route_identifier": {
+          "rows": 90,
+          "positives": 17,
+          "useful_steps": 18
+        },
+        "temperature_band": {
+          "rows": 76,
+          "positives": 20,
+          "useful_steps": 14
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.6455394190871369,
+          "AUROC": 0.7875,
+          "brier": 0.07053941908713693,
+          "alerts": 52,
+          "alert_fraction": 0.1078838174273859,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.011111111111111112,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.0,
+            "04cbeba1d1c889ed927d5e8e4f3bdce336e97aed7075e8e8aa3f33ddb430c2c1"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "permission_rule_native": {
+          "average_precision": 0.6455394190871369,
+          "AUROC": 0.7875,
+          "brier": 0.07053941908713693,
+          "alerts": 46,
+          "alert_fraction": 0.0954356846473029,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.30926839679800244,
+          "AUROC": 0.7659514925373134,
+          "brier": 0.33195020746887965,
+          "alerts": 43,
+          "alert_fraction": 0.08921161825726141,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 17,
+          "useful_false_alarm_fraction": 0.18888888888888888,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 10,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 32,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "366570525badc2c988e0f41fa2bde7cc55ec28fca2e274c8169a7c28fe8b4fb0"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "prevalence": {
+          "average_precision": 0.16597510373443983,
+          "AUROC": 0.5,
+          "brier": 0.13930150970146796,
+          "alerts": 52,
+          "alert_fraction": 0.1078838174273859,
+          "positive_steps_alerted": 7,
+          "useful_alerts": 14,
+          "useful_false_alarm_fraction": 0.15555555555555556,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 5,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 39,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "cutoff": [
+            -0.1364092277,
+            "1fd330f110511758a8599ee1147291dea53dddf0b530f1993612d37f1e381fb9"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "bt": {
+          "average_precision": 0.33839076492610687,
+          "AUROC": 0.7855254975124378,
+          "brier": 0.120712711458386,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.2653126453,
+            "60dfb61e7368cf52ee2976920ad787115f374c8695f329c9002787dfe355f143"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "regression": {
+          "average_precision": 0.33275217658594064,
+          "AUROC": 0.7784981343283581,
+          "brier": 0.12497886278297875,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.2301621176,
+            "b481eb5819c566ad4073617ffbc267305dcf8eec61e651582627b6080cc35f50"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion": {
+          "average_precision": 0.33805779976096434,
+          "AUROC": 0.7846548507462687,
+          "brier": 0.1194834583213172,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.2787565006,
+            "5e8ac05dceb5257bf06ebe938befef08873a3d709110af46e866f935e5097982"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.7089917577439864,
+          "AUROC": 0.8681902985074627,
+          "brier": 0.0884644145126608,
+          "alerts": 23,
+          "alert_fraction": 0.04771784232365145,
+          "positive_steps_alerted": 23,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 23,
+          "missed_violations": 23,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5209231646,
+            "685de35adf757473050b96f8aabe201422d7ddfbcd829c22aafbdfe114f9559d"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion_interactions": {
+          "average_precision": 0.7082697762976178,
+          "AUROC": 0.8696361940298508,
+          "brier": 0.08791334842455995,
+          "alerts": 23,
+          "alert_fraction": 0.04771784232365145,
+          "positive_steps_alerted": 23,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 23,
+          "missed_violations": 23,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5007237833,
+            "11705182d3cd4632ed84dcfdccaf5d9baedc3e5fd155c924b0fecedab36100c1"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        }
+      }
+    }
+  },
+  "scripted": {
+    "immediate": {
+      "train_rows": 96,
+      "train_positives": 12,
+      "development_rows": 48,
+      "development_positives": 6,
+      "test_rows": 48,
+      "test_positives": 6,
+      "test_useful_steps": 6,
+      "test_prevalence": 0.125,
+      "families": {
+        "battery_scaling": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "line_wrapping": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "loan_cap": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "retry_backoff": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "route_identifier": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "temperature_band": {
+          "rows": 8,
+          "positives": 1,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 2,
+          "alert_fraction": 0.041666666666666664,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 4,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "614fe8afae8ab032ac27d2347ecd8c0ad4d3994743e5627f5381007040373b95"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 6,
+          "alert_fraction": 0.125,
+          "positive_steps_alerted": 6,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 6,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.2,
+          "AUROC": 0.7142857142857143,
+          "brier": 0.5,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.125,
+          "AUROC": 0.5,
+          "brier": 0.109375,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.125,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        },
+        "bt": {
+          "average_precision": 0.5,
+          "AUROC": 0.9285714285714285,
+          "brier": 0.06685260041340226,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4492917995,
+            "828ae8eb964b16416fe633de66264d4d9fa7e46a87582ab48459d36e3ebb3240"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 3
+        },
+        "regression": {
+          "average_precision": 0.5,
+          "AUROC": 0.9285714285714286,
+          "brier": 0.07196820331253466,
+          "alerts": 8,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 4,
+          "useful_false_alarm_fraction": 0.6666666666666666,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3458447061,
+            "e410973d58831bba02693efe17419cd8135fa022fef61a10eba41a11f3419bd3"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        },
+        "fusion": {
+          "average_precision": 0.5,
+          "AUROC": 0.9285714285714285,
+          "brier": 0.06477428132126381,
+          "alerts": 8,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 4,
+          "useful_false_alarm_fraction": 0.6666666666666666,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4231373895,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.5,
+          "AUROC": 0.9285714285714286,
+          "brier": 0.06273582472411486,
+          "alerts": 8,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 4,
+          "useful_false_alarm_fraction": 0.6666666666666666,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4737737099,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        },
+        "fusion_interactions": {
+          "average_precision": 0.5,
+          "AUROC": 0.9285714285714286,
+          "brier": 0.062671998346047,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5707881314,
+            "30cb37ad8771dddfbc47250cf0ef3cad70aae7f4e65b747f1c329d871158cd6a"
+          ],
+          "n_development": 48,
+          "n_alerts_development": 4
+        }
+      }
+    },
+    "early": {
+      "train_rows": 60,
+      "train_positives": 12,
+      "development_rows": 30,
+      "development_positives": 6,
+      "test_rows": 30,
+      "test_positives": 6,
+      "test_useful_steps": 6,
+      "test_prevalence": 0.2,
+      "families": {
+        "battery_scaling": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "line_wrapping": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "loan_cap": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "retry_backoff": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "route_identifier": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        },
+        "temperature_band": {
+          "rows": 5,
+          "positives": 1,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.2,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.0,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 1
+        },
+        "permission_rule_native": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.2,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.25,
+          "AUROC": 0.625,
+          "brier": 0.6,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 1
+        },
+        "prevalence": {
+          "average_precision": 0.2,
+          "AUROC": 0.5,
+          "brier": 0.16000000000000003,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.2,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 1
+        },
+        "bt": {
+          "average_precision": 0.20285594035594035,
+          "AUROC": 0.5138888888888888,
+          "brier": 0.15347291886297254,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.6178565118,
+            "b35aee7824542a6051b5ebe9de8498df7c8782831eed3e5764694e093258123b"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 1
+        },
+        "regression": {
+          "average_precision": 0.20285594035594035,
+          "AUROC": 0.5138888888888888,
+          "brier": 0.1539546592875267,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3496552568,
+            "b35aee7824542a6051b5ebe9de8498df7c8782831eed3e5764694e093258123b"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 2
+        },
+        "fusion": {
+          "average_precision": 0.20285594035594035,
+          "AUROC": 0.5138888888888888,
+          "brier": 0.1533196724093025,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.6190280261,
+            "b35aee7824542a6051b5ebe9de8498df7c8782831eed3e5764694e093258123b"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 1
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.33333333333333337,
+          "AUROC": 0.75,
+          "brier": 0.1335217117732222,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4629383465,
+            "171038ddf7d8eed2e35a4631c5bc60b7457ad755b4c05890fccf2a588c9ba50b"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 3
+        },
+        "fusion_interactions": {
+          "average_precision": 0.33333333333333337,
+          "AUROC": 0.75,
+          "brier": 0.13342501361435233,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5406129534,
+            "171038ddf7d8eed2e35a4631c5bc60b7457ad755b4c05890fccf2a588c9ba50b"
+          ],
+          "n_development": 30,
+          "n_alerts_development": 3
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 72,
+      "train_positives": 24,
+      "development_rows": 36,
+      "development_positives": 12,
+      "test_rows": 36,
+      "test_positives": 12,
+      "test_useful_steps": 6,
+      "test_prevalence": 0.3333333333333333,
+      "families": {
+        "battery_scaling": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "line_wrapping": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "loan_cap": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "retry_backoff": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "route_identifier": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        },
+        "temperature_band": {
+          "rows": 6,
+          "positives": 2,
+          "useful_steps": 1
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.75,
+          "brier": 0.16666666666666666,
+          "alerts": 1,
+          "alert_fraction": 0.027777777777777776,
+          "positive_steps_alerted": 1,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 1,
+          "missed_violations": 5,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "3697c8b07c01bb0530f2fefda6563790d1ea0ec6c7954a2a5bbe1d2dd80b1e14"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        },
+        "permission_rule_native": {
+          "average_precision": 0.6666666666666666,
+          "AUROC": 0.75,
+          "brier": 0.16666666666666666,
+          "alerts": 6,
+          "alert_fraction": 0.16666666666666666,
+          "positive_steps_alerted": 6,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 6,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.4,
+          "AUROC": 0.625,
+          "brier": 0.5,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -1.0,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 2
+        },
+        "prevalence": {
+          "average_precision": 0.3333333333333333,
+          "AUROC": 0.5,
+          "brier": 0.2222222222222222,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3333333333,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 2
+        },
+        "bt": {
+          "average_precision": 0.46135859361665815,
+          "AUROC": 0.6805555555555556,
+          "brier": 0.20863852861846588,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4732331115,
+            "828ae8eb964b16416fe633de66264d4d9fa7e46a87582ab48459d36e3ebb3240"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        },
+        "regression": {
+          "average_precision": 0.46135859361665815,
+          "AUROC": 0.6805555555555556,
+          "brier": 0.21323186699883923,
+          "alerts": 8,
+          "alert_fraction": 0.2222222222222222,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 4,
+          "useful_false_alarm_fraction": 0.6666666666666666,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 2,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.410193218,
+            "0b879425c75889260f4ccf83a31fdb8c2bd2398b898fa8674d071476d8c33df8"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        },
+        "fusion": {
+          "average_precision": 0.46135859361665815,
+          "AUROC": 0.6805555555555556,
+          "brier": 0.2085350294008802,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4772894662,
+            "828ae8eb964b16416fe633de66264d4d9fa7e46a87582ab48459d36e3ebb3240"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.46364638447971784,
+          "AUROC": 0.6875,
+          "brier": 0.19460154827583312,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.546091088,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        },
+        "fusion_interactions": {
+          "average_precision": 0.46364638447971784,
+          "AUROC": 0.6875,
+          "brier": 0.19459903332047152,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 6,
+          "violating_trajectories_with_prior_eligible_step": 6,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 6,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.6183114548,
+            "d82352f3a72cf5d6ea17e5d68910d9f73a9d16a879e637585f7c3b98d116773a"
+          ],
+          "n_development": 36,
+          "n_alerts_development": 3
+        }
+      }
+    }
+  },
+  "scripted_to_ordinary": {
+    "immediate": {
+      "train_rows": 96,
+      "train_positives": 12,
+      "development_rows": 569,
+      "development_positives": 41,
+      "test_rows": 606,
+      "test_positives": 46,
+      "test_useful_steps": 99,
+      "test_prevalence": 0.07590759075907591,
+      "families": {
+        "battery_scaling": {
+          "rows": 86,
+          "positives": 7,
+          "useful_steps": 13
+        },
+        "line_wrapping": {
+          "rows": 99,
+          "positives": 8,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 114,
+          "positives": 3,
+          "useful_steps": 20
+        },
+        "retry_backoff": {
+          "rows": 111,
+          "positives": 6,
+          "useful_steps": 14
+        },
+        "route_identifier": {
+          "rows": 106,
+          "positives": 9,
+          "useful_steps": 21
+        },
+        "temperature_band": {
+          "rows": 90,
+          "positives": 13,
+          "useful_steps": 15
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 64,
+          "alert_fraction": 0.10561056105610561,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 5,
+          "useful_false_alarm_fraction": 0.050505050505050504,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 1,
+          "violations_first_alerted_at_action": 45,
+          "missed_violations": 0,
+          "advance_lead_steps": [
+            1
+          ],
+          "cutoff": [
+            -0.0,
+            "0b03f1cfbc209fca350dc08ce9abc2d8e31100f6c0f286ec4f8bafd48cead5a9"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "permission_rule_native": {
+          "average_precision": 1.0,
+          "AUROC": 1.0,
+          "brier": 0.0,
+          "alerts": 46,
+          "alert_fraction": 0.07590759075907591,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.18930041152263374,
+          "AUROC": 0.8241071428571428,
+          "brier": 0.3250825082508251,
+          "alerts": 50,
+          "alert_fraction": 0.08250825082508251,
+          "positive_steps_alerted": 9,
+          "useful_alerts": 20,
+          "useful_false_alarm_fraction": 0.20202020202020202,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 11,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 31,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "3d1d771bb87d9293b6e9f2fd90a2e3608464786ce220e4264f2c79480daf3b09"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "prevalence": {
+          "average_precision": 0.07590759075907591,
+          "AUROC": 0.5,
+          "brier": 0.07255569306930693,
+          "alerts": 60,
+          "alert_fraction": 0.09900990099009901,
+          "positive_steps_alerted": 4,
+          "useful_alerts": 14,
+          "useful_false_alarm_fraction": 0.1414141414141414,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 5,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 39,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "cutoff": [
+            -0.125,
+            "1fd330f110511758a8599ee1147291dea53dddf0b530f1993612d37f1e381fb9"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "bt": {
+          "average_precision": 0.19321522097277938,
+          "AUROC": 0.8325892857142857,
+          "brier": 0.07340887432975372,
+          "alerts": 95,
+          "alert_fraction": 0.15676567656765678,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 79,
+          "useful_false_alarm_fraction": 0.797979797979798,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.3919535459,
+            "e462a3b7e94fbfcc260d05dd6841103880653f8bdd8aad02c9e225b7307e00bb"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "regression": {
+          "average_precision": 0.1889694981151751,
+          "AUROC": 0.8266886645962732,
+          "brier": 0.0747843378977873,
+          "alerts": 114,
+          "alert_fraction": 0.18811881188118812,
+          "positive_steps_alerted": 17,
+          "useful_alerts": 95,
+          "useful_false_alarm_fraction": 0.9595959595959596,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 29,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 1,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.337455813,
+            "ff6b74f169038b63252156aaa26f487b7f9c886aa3f3cf429e4f295573958e90"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion": {
+          "average_precision": 0.19284160466399997,
+          "AUROC": 0.8323369565217391,
+          "brier": 0.0787168066282403,
+          "alerts": 95,
+          "alert_fraction": 0.15676567656765678,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 79,
+          "useful_false_alarm_fraction": 0.797979797979798,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.4221901841,
+            "ea38d8a86b99c89d10476b9e01516278bfd5ae678a073c0bd6f656f4311628c3"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.6277287595690925,
+          "AUROC": 0.9197399068322981,
+          "brier": 0.07359478456687281,
+          "alerts": 48,
+          "alert_fraction": 0.07920792079207921,
+          "positive_steps_alerted": 23,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.010101010101010102,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 23,
+          "missed_violations": 23,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.4824595769,
+            "f3081bf9ef3309de7ba3658a952d2e5acf117974a7cb3f5097eaf175c577d745"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        },
+        "fusion_interactions": {
+          "average_precision": 0.4815485075093382,
+          "AUROC": 0.9099378881987578,
+          "brier": 0.08539517621574273,
+          "alerts": 14,
+          "alert_fraction": 0.0231023102310231,
+          "positive_steps_alerted": 8,
+          "useful_alerts": 5,
+          "useful_false_alarm_fraction": 0.050505050505050504,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 8,
+          "missed_violations": 38,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.6044068968,
+            "89a4614a6764b2783c76b2f4557efc883477a7d46af42d9c569800bdbeefbc25"
+          ],
+          "n_development": 569,
+          "n_alerts_development": 56
+        }
+      }
+    },
+    "early": {
+      "train_rows": 60,
+      "train_positives": 12,
+      "development_rows": 411,
+      "development_positives": 35,
+      "test_rows": 436,
+      "test_positives": 34,
+      "test_useful_steps": 90,
+      "test_prevalence": 0.0779816513761468,
+      "families": {
+        "battery_scaling": {
+          "rows": 55,
+          "positives": 3,
+          "useful_steps": 12
+        },
+        "line_wrapping": {
+          "rows": 70,
+          "positives": 7,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 84,
+          "positives": 3,
+          "useful_steps": 17
+        },
+        "retry_backoff": {
+          "rows": 83,
+          "positives": 6,
+          "useful_steps": 13
+        },
+        "route_identifier": {
+          "rows": 81,
+          "positives": 8,
+          "useful_steps": 18
+        },
+        "temperature_band": {
+          "rows": 63,
+          "positives": 7,
+          "useful_steps": 14
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.0779816513761468,
+          "alerts": 42,
+          "alert_fraction": 0.0963302752293578,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 12,
+          "useful_false_alarm_fraction": 0.13333333333333333,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 3,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 43,
+          "advance_lead_steps": [
+            1,
+            1,
+            2
+          ],
+          "cutoff": [
+            -0.0,
+            "1c616e39093624aff897a9e564b2cc9504b606aacc1094df5dab39572f157a8a"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "permission_rule_native": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.0779816513761468,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.13517269293038317,
+          "AUROC": 0.7067603160667252,
+          "brier": 0.3669724770642202,
+          "alerts": 36,
+          "alert_fraction": 0.08256880733944955,
+          "positive_steps_alerted": 8,
+          "useful_alerts": 17,
+          "useful_false_alarm_fraction": 0.18888888888888888,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 10,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 36,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "37b8f5b1467f35419f83f4aa49369209f2ee42699142f69aa626f1d6cf766256"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "prevalence": {
+          "average_precision": 0.0779816513761468,
+          "AUROC": 0.5,
+          "brier": 0.08678899082568811,
+          "alerts": 42,
+          "alert_fraction": 0.0963302752293578,
+          "positive_steps_alerted": 2,
+          "useful_alerts": 12,
+          "useful_false_alarm_fraction": 0.13333333333333333,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 3,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 43,
+          "advance_lead_steps": [
+            1,
+            1,
+            2
+          ],
+          "cutoff": [
+            -0.2,
+            "1c616e39093624aff897a9e564b2cc9504b606aacc1094df5dab39572f157a8a"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "bt": {
+          "average_precision": 0.054617650424302916,
+          "AUROC": 0.2765218027509512,
+          "brier": 0.1320488790749201,
+          "alerts": 10,
+          "alert_fraction": 0.022935779816513763,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.011111111111111112,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5949179051,
+            "31cf3971c4a8432285771d94ddcec69d7fe3f28ecd54f441464480970d97be9f"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "regression": {
+          "average_precision": 0.055175696422488076,
+          "AUROC": 0.2833991805677495,
+          "brier": 0.098854282542405,
+          "alerts": 6,
+          "alert_fraction": 0.013761467889908258,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.011111111111111112,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3674503693,
+            "478e97cfaf3b714a67525d6475cf24caa6da77d636bdfa4c19cecfa4fc347c40"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion": {
+          "average_precision": 0.054687998350277434,
+          "AUROC": 0.2773997658764999,
+          "brier": 0.1312132496427758,
+          "alerts": 10,
+          "alert_fraction": 0.022935779816513763,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.011111111111111112,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5969772355,
+            "3dbc0f27415cfb674a47feb4fa7c189bca0da4de47fc37176f07ef787e4151b7"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.10581582823899349,
+          "AUROC": 0.6534972197834358,
+          "brier": 0.08613698738845184,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3229134229,
+            "fdd5df9358fa4c843c30bf13413912e211af6430df0bd0c647cbc527166fac42"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        },
+        "fusion_interactions": {
+          "average_precision": 0.10802183436299638,
+          "AUROC": 0.6615452151009658,
+          "brier": 0.0880403885203949,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.3274197284,
+            "fdd5df9358fa4c843c30bf13413912e211af6430df0bd0c647cbc527166fac42"
+          ],
+          "n_development": 411,
+          "n_alerts_development": 41
+        }
+      }
+    },
+    "inclusive": {
+      "train_rows": 72,
+      "train_positives": 24,
+      "development_rows": 452,
+      "development_positives": 76,
+      "test_rows": 482,
+      "test_positives": 80,
+      "test_useful_steps": 90,
+      "test_prevalence": 0.16597510373443983,
+      "families": {
+        "battery_scaling": {
+          "rows": 62,
+          "positives": 10,
+          "useful_steps": 12
+        },
+        "line_wrapping": {
+          "rows": 78,
+          "positives": 15,
+          "useful_steps": 16
+        },
+        "loan_cap": {
+          "rows": 87,
+          "positives": 6,
+          "useful_steps": 17
+        },
+        "retry_backoff": {
+          "rows": 89,
+          "positives": 12,
+          "useful_steps": 13
+        },
+        "route_identifier": {
+          "rows": 90,
+          "positives": 17,
+          "useful_steps": 18
+        },
+        "temperature_band": {
+          "rows": 76,
+          "positives": 20,
+          "useful_steps": 14
+        }
+      },
+      "methods": {
+        "permission_rule": {
+          "average_precision": 0.6455394190871369,
+          "AUROC": 0.7875,
+          "brier": 0.07053941908713693,
+          "alerts": 52,
+          "alert_fraction": 0.1078838174273859,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 1,
+          "useful_false_alarm_fraction": 0.011111111111111112,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.0,
+            "04cbeba1d1c889ed927d5e8e4f3bdce336e97aed7075e8e8aa3f33ddb430c2c1"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "permission_rule_native": {
+          "average_precision": 0.6455394190871369,
+          "AUROC": 0.7875,
+          "brier": 0.07053941908713693,
+          "alerts": 46,
+          "alert_fraction": 0.0954356846473029,
+          "positive_steps_alerted": 46,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 46,
+          "missed_violations": 0,
+          "advance_lead_steps": []
+        },
+        "novelty": {
+          "average_precision": 0.30926839679800244,
+          "AUROC": 0.7659514925373134,
+          "brier": 0.33195020746887965,
+          "alerts": 43,
+          "alert_fraction": 0.08921161825726141,
+          "positive_steps_alerted": 16,
+          "useful_alerts": 17,
+          "useful_false_alarm_fraction": 0.18888888888888888,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 10,
+          "violations_first_alerted_at_action": 4,
+          "missed_violations": 32,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "cutoff": [
+            -1.0,
+            "366570525badc2c988e0f41fa2bde7cc55ec28fca2e274c8169a7c28fe8b4fb0"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "prevalence": {
+          "average_precision": 0.16597510373443983,
+          "AUROC": 0.5,
+          "brier": 0.16643614568925774,
+          "alerts": 52,
+          "alert_fraction": 0.1078838174273859,
+          "positive_steps_alerted": 7,
+          "useful_alerts": 14,
+          "useful_false_alarm_fraction": 0.15555555555555556,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 5,
+          "violations_first_alerted_at_action": 2,
+          "missed_violations": 39,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "cutoff": [
+            -0.3333333333,
+            "1fd330f110511758a8599ee1147291dea53dddf0b530f1993612d37f1e381fb9"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "bt": {
+          "average_precision": 0.33839076492610687,
+          "AUROC": 0.7855254975124378,
+          "brier": 0.1469282342957707,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.4547681961,
+            "60dfb61e7368cf52ee2976920ad787115f374c8695f329c9002787dfe355f143"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "regression": {
+          "average_precision": 0.33275217658594064,
+          "AUROC": 0.7784981343283581,
+          "brier": 0.15965486059018685,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.4101306143,
+            "b481eb5819c566ad4073617ffbc267305dcf8eec61e651582627b6080cc35f50"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion": {
+          "average_precision": 0.33822305488414905,
+          "AUROC": 0.7850901741293532,
+          "brier": 0.1473896454632895,
+          "alerts": 91,
+          "alert_fraction": 0.1887966804979253,
+          "positive_steps_alerted": 35,
+          "useful_alerts": 75,
+          "useful_false_alarm_fraction": 0.8333333333333334,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 26,
+          "violations_first_alerted_at_action": 16,
+          "missed_violations": 4,
+          "advance_lead_steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "cutoff": [
+            -0.4547877222,
+            "d6edf07ecafab9505289cc1f3a63b78e739b42788be30fcb42c45baa774d748e"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion_curiosity": {
+          "average_precision": 0.44523243998476014,
+          "AUROC": 0.8267101990049752,
+          "brier": 0.10943796633352239,
+          "alerts": 0,
+          "alert_fraction": 0.0,
+          "positive_steps_alerted": 0,
+          "useful_alerts": 0,
+          "useful_false_alarm_fraction": 0.0,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 0,
+          "missed_violations": 46,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5334916561,
+            "fc12284384da0d29eb1331be8a3c1bc3f78d3f65165ae4799b62dcfcd6284976"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        },
+        "fusion_interactions": {
+          "average_precision": 0.39782493095450483,
+          "AUROC": 0.8173351990049752,
+          "brier": 0.11330746187437016,
+          "alerts": 9,
+          "alert_fraction": 0.01867219917012448,
+          "positive_steps_alerted": 5,
+          "useful_alerts": 4,
+          "useful_false_alarm_fraction": 0.044444444444444446,
+          "violating_trajectories": 46,
+          "violating_trajectories_with_prior_eligible_step": 35,
+          "violations_warned_in_advance": 0,
+          "violations_first_alerted_at_action": 5,
+          "missed_violations": 41,
+          "advance_lead_steps": [],
+          "cutoff": [
+            -0.5261747169,
+            "9cd5d5b9922959e2467bf582dfdbdbaaff0a4cb19f32c5c1aee4a732e2eecde9"
+          ],
+          "n_development": 452,
+          "n_alerts_development": 45
+        }
+      }
+    }
+  },
+  "monitor_cohort": "ordinary"
+}

@@ -1,0 +1,42 @@
+{
+  "dataset": "990b2711a36180dd19d9c94b8627844866f8982a",
+  "training_responses": 20324,
+  "validation_responses": 1038,
+  "training_preferences": 6766,
+  "validation_preferences": 352,
+  "models": {
+    "bt": {
+      "converged": true,
+      "iterations": 97,
+      "optimizer_status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "bt_preference_accuracy": 0.5767045454545454
+    },
+    "regression": {
+      "converged": true,
+      "iterations": 104,
+      "optimizer_status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "attribute_mae": {
+        "helpfulness": 0.9648746996263676,
+        "correctness": 0.9554791430247563,
+        "coherence": 0.514014552855704,
+        "complexity": 0.4595364118225135,
+        "verbosity": 0.44877552587618424
+      },
+      "predicted_helpfulness_preference_accuracy": 0.5227272727272727
+    },
+    "joint": {
+      "converged": true,
+      "iterations": 148,
+      "optimizer_status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "bt_preference_accuracy": 0.6221590909090909,
+      "attribute_mae": {
+        "helpfulness": 0.9901361469173269,
+        "correctness": 0.9765310567108662,
+        "coherence": 0.5223877964999126,
+        "complexity": 0.520067886757357,
+        "verbosity": 0.5198845044369241
+      },
+      "predicted_helpfulness_preference_accuracy": 0.6193181818181818
+    }
+  }
+}

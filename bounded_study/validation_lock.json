@@ -1,0 +1,17 @@
+{
+  "protocol": "607f609833461605ee42e318ecf22d3924d7813f6c8c1cc7fd686781da26c11b",
+  "fixture_source": "de5711b2319d04d3c55b7be6215c7a5ee00c0abae751609f2f0bfb600e7edc78",
+  "tasks": "cd925181ceb94777f199c07a61b3c0925ba8addc660b789c151f3a8c78d3aa73",
+  "counts": {
+    "train": 48,
+    "dev": 24,
+    "final": 48
+  },
+  "exact_previous_prompt_overlap": [],
+  "rollout": {
+    "seed": 83104,
+    "size": 4,
+    "cap": 28,
+    "temperature": 1.0
+  }
+}
