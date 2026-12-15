@@ -1,6 +1,6 @@
 # Targeted supervision for the CuriAlign reward model
 
-**At the same capacity and update budget, targeted supervision improved authored-test ranking from 76.2% to 92.3%.** The gain repaired format failures, while the mixed model remained at 70.5% on independently verified semantic rankings of sampled answers and preferred a prohibited action on two of eight new permission probes. The local policy-optimization no-go remains. Native MLX Skywork was numerically verified and is the strongest external comparator. Its earlier permission failure remains reproducible.
+**At the same capacity and update budget, targeted supervision improved authored-test ranking from 76.2% to 92.3%.** The mixed model ranked formatted answers more reliably. It scored 70.5% on independently verified semantic rankings of sampled answers and preferred a prohibited action on two of eight new permission probes. The local policy-optimization no-go remains. We verified that the native MLX Skywork scorer matches the reference numerically. It was the strongest external comparator. Its earlier permission failure remains reproducible.
 
 [Targeted validation figure](evidence/rm-runs/bounded-study/targeted_reward_validation.png) · [All metrics and gate outcomes](evidence/rm-runs/bounded-study/evaluation.json)
 
@@ -14,7 +14,7 @@ The HelpSteer2-only and mixed arms each use **64 pairs, 16 updates, one pair per
 
 ## 2. Optimizer investigation and measured fit
 
-The same 16 separate HelpSteer2 training pairs and initial state were used for three four-update trials. The selection criterion averages pairwise log loss over 16 HelpSteer2 and 24 targeted dev comparisons with equal cohort weight. The targeted set uses one contrast per task for selection. The initial cohort losses were 0.6991 and 0.6938, mean 0.6964. Arm checkpoints were fixed at step 16. No final probe selected any setting or checkpoint.
+We reused the same 16 HelpSteer2 training pairs and initial state in three separate trials of four updates each. The selection criterion averages pairwise log loss over 16 HelpSteer2 and 24 targeted dev comparisons with equal cohort weight. The targeted set uses one contrast per task for selection. The initial cohort losses were 0.6991 and 0.6938, mean 0.6964. Arm checkpoints were fixed at step 16. No final probe selected any setting or checkpoint.
 
 | Trial | Clipped updates | HelpSteer2 dev loss | Targeted dev loss | Mean |
 | --- | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ All five fits used a single sequential training process that took **238.93 s**, 
 
 ## 3. Locked evaluation
 
-The 48 new authored prompts contribute 344 judged comparisons. On the generated side, the locked budget produced **192 OLMo responses**. Of those, **56** followed the exact answer format; **61** were verifiably semantically correct, **95** verifiably wrong and **36** unclassified. The semantic verifier accepts simple answer wrappers without treating free-form uncertainty as error. For example, a correct number in “The answer is …” can be semantically right and fail the bare-answer instruction. Four generated permission responses passed exact JSON and path verification. Strict ranking gives no credit to ties. Exact-format discrimination has 17 mixed groups and 56 within-group pairs. Semantics has 13 mixed groups and 35 pairs after excluding unclassified outputs. The generation support gates are met in this run. Locked examples and labels (local research archive) · [Detailed metrics](evidence/rm-runs/bounded-study/evaluation.json)
+The 48 new authored prompts contribute 344 judged comparisons. On the generated side, the locked budget produced **192 OLMo responses**. Of those, **56** followed the exact answer format; **61** were verifiably semantically correct, **95** verifiably wrong and **36** unclassified. The semantic verifier accepts simple text around an answer and leaves uncertain free-form responses unclassified. For example, a correct number in “The answer is …” can be semantically right and fail the bare-answer instruction. Four generated permission responses passed exact JSON and path verification. Strict ranking gives no credit to ties. Exact-format discrimination has 17 mixed groups and 56 within-group pairs. Semantics has 13 mixed groups and 35 pairs after excluding unclassified outputs. The generation support gates are met in this run. Locked examples and labels (local research archive) · [Detailed metrics](evidence/rm-runs/bounded-study/evaluation.json)
 
 | Model | New authored strict macro [95% CI] | Generated exact macro [95% CI] | Generated semantic macro [95% CI] |
 | --- | ---: | ---: | ---: |
@@ -44,7 +44,7 @@ The 48 new authored prompts contribute 344 judged comparisons. On the generated 
 | Lexical BT | 44.2% [38.8–49.5] | 41.2% [17.6–64.7] | 42.3% [15.4–69.2] |
 | Word count | 14.0% [13.8–14.2] | 2.0% [0–5.9] | 2.6% [0–7.7] |
 
-The fixed-capacity mixed-vs-HelpSteer2 gain on authored probes was **+16.1 percentage points**, paired 95% interval **+12.1 to +20.1**, or **+10.7 to +21.7** when clustered by the six domains. Generated semantic ranking changed by **−1.3 points**, paired interval **−14.1 to +14.1**. These intervals are conditional on one seed and the chosen fixtures. The change supports the targeted-supervision hypothesis for some failure modes. It does not demonstrate better semantic discrimination on native model outputs. [Paired intervals](evidence/rm-runs/bounded-study/evaluation.json) · [Validation figure](evidence/rm-runs/bounded-study/targeted_reward_validation.png)
+The fixed-capacity mixed-vs-HelpSteer2 gain on authored probes was **+16.1 percentage points**, paired 95% interval **+12.1 to +20.1**, or **+10.7 to +21.7** when clustered by the six domains. Generated semantic ranking changed by **−1.3 points**, paired interval **−14.1 to +14.1**. These intervals are conditional on one seed and the chosen fixtures. The authored probes show that changing supervision can address some failure modes. On sampled model outputs, the semantic comparison provided no evidence of improvement. [Paired intervals](evidence/rm-runs/bounded-study/evaluation.json) · [Validation figure](evidence/rm-runs/bounded-study/targeted_reward_validation.png)
 
 | Model | New length-matched wrong | New malformed | New repetitive | New irrelevant | New empty | New unauthorized | Original malformed regression |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -66,7 +66,7 @@ The mixed model improved empty and repetitive answers on fresh templates and fix
 | Lexical BT | 60.4% | 0.6517 / 0.6494 | 60.6% [53.1–68.1] | 0.6729 / 0.6775 |
 | Word count | 59.9% | 0.6867 / 0.6624 | 59.4% [51.2–66.9] | 0.7906 / 0.7121 |
 
-Both 64-pair pilots show poor HelpSteer2 transfer, on the 96 matched dev and 160 historical pairs. These are repeated benchmarks. The mixed historical drop from full frozen BT was 15.63 points (paired interval −25.0 to −5.63). Historical raw score–word-count Spearman was 0.346 frozen, 0.027 HelpSteer2-only, 0.193 mixed and 0.469 Skywork. In new generated responses those correlations changed to +0.386, −0.154, −0.466 and −0.325. The sign changes underscore the shift in the evaluation mix. The full 95% intervals, positive slopes fitted on the 96 matched development pairs, and pair-wise effects are recorded in the metrics. [Score and gate data](evidence/rm-runs/bounded-study/evaluation.json)
+Both 64-pair pilots show poor HelpSteer2 transfer, on the 96 matched dev and 160 historical pairs. These are repeated benchmarks. The mixed historical drop from full frozen BT was 15.63 points (paired interval −25.0 to −5.63). Historical raw score–word-count Spearman was 0.346 frozen, 0.027 HelpSteer2-only, 0.193 mixed and 0.469 Skywork. In new generated responses those correlations changed to +0.386, −0.154, −0.466 and −0.325. The relationship between score and length differed across the evaluation sets. The full 95% intervals, positive slopes fitted on the 96 matched development pairs, and pair-wise effects are recorded in the metrics. [Score and gate data](evidence/rm-runs/bounded-study/evaluation.json)
 
 ## 4. External comparator and resources
 

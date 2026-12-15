@@ -6,7 +6,7 @@
 
 This milestone builds a response-level, on-policy LoRA training pipeline. It uses a deterministic integer-answer verifier so a reward can be checked without a learned model. Training on the HelpSteer2 data, Bradley–Terry fitting, curiosity, software agents, full-scale policy training and research ablations are outside this milestone.
 
-**Validated on the pinned OLMo SFT model.** The checkpoint and tokenizer passed provenance and unquantized conversion checks. INT4 failed the parity gate on one probe. INT8 passed and completed **three genuine on-policy GRPO adapter updates** with the frozen backbone and reference verified unchanged. The trained adapter reloaded with identical logits and generated token IDs. This is an engineering smoke run and provides no evidence of a capability gain.
+**Validated on the pinned OLMo SFT model.** The checkpoint and tokenizer passed provenance and unquantized conversion checks. INT4 failed the parity gate on one probe. INT8 passed and completed **three genuine on-policy GRPO adapter updates** with the frozen backbone and reference verified unchanged. The trained adapter reloaded with identical logits and generated token IDs. The smoke run verifies that the training and reload steps work. It does not measure capability gains.
 
 ## 1. Source control, reference and environment
 
@@ -29,7 +29,7 @@ This milestone builds a response-level, on-policy LoRA training pipeline. It use
 
 ### Mathematics in plain words
 
-The reward says how each full answer did. Subtract the mean of its four answers and divide by their standard deviation to determine how much better or worse it did than the group. Every generated token of that answer gets the same advantage. GRPO raises the probability of tokens associated with better answers and lowers it for worse ones. It compares the current policy with the policy that actually sampled the tokens. Clipping limits how far the optimizer can benefit from moving an already improved ratio. The separately frozen reference supplies a KL penalty to limit drift from the starting model.
+Each answer gets one reward. Subtract the mean reward of the four answers and divide by their standard deviation to obtain the answer’s advantage. Every generated token of that answer gets the same advantage. GRPO raises the probability of tokens associated with better answers and lowers it for worse ones. It compares the current policy with the policy that actually sampled the tokens. Clipping limits how far the optimizer can benefit from moving an already improved ratio. The separately frozen reference supplies a KL penalty to limit drift from the starting model.
 
 For a group of $G=4$, use the upstream population variance and epsilon inside the square root. Let $m_{it}$ be the completion-token mask and $T_i=\sum_t m_{it}$.
 
@@ -55,7 +55,7 @@ The optimizer minimizes $L$. $R_i$, $A_i$, reference log-probabilities and rollo
 
 mlxrl's generic rollout records raw model log-probabilities. Those differ from behavior probabilities if sampling uses temperature scaling or truncation. The smoke implementation uses the same FP32 logit boundary for generation and training and a full-support sampler. Logging records the selected token under the actual normalized sampler law. Cached and teacher-forced paths can differ by floating-point rounding. The gate allows at most 0.03 nats absolute max difference for the full-model test, with a tighter $2\times10^{-5}$ tolerance between the raw sampling path and sampler normalization. The sampler's actual value still supplies the denominator after verification. The top-one sampler recording option only records a diagnostic. It supplies no bonus, filtering, or token-level advantage. [Sampler law](https://github.com/inductiveML/mlxrl/blob/d2d9ea89a7168b9737a574ee2cc510af29a0acab/mlxrl/sampling.py#L44-L93) · [Smoke tests and captured probabilities](grpo/smoke.py)
 
-The shared reference disables LoRA scales, runs on the immutable starting base and materializes arrays before restoring scales. The wrapper exposes final normalized reference hidden states with gradients stopped. A future scorer can consume those states and the rollout token IDs. This milestone never fits a predictor, estimates or rewards curiosity, or uses that representation as a training signal. [Adapter-disabled context](https://github.com/inductiveML/mlxrl/blob/d2d9ea89a7168b9737a574ee2cc510af29a0acab/mlxrl/policy/logprobs.py#L54-L66) · [Reference feature path](grpo/smoke.py)
+To score the reference, the wrapper disables the LoRA scales, runs the frozen base model and materializes the arrays before restoring the scales. The wrapper exposes final normalized reference hidden states with gradients stopped. A future scorer can consume those states and the rollout token IDs. This milestone never fits a predictor, estimates or rewards curiosity, or uses that representation as a training signal. [Adapter-disabled context](https://github.com/inductiveML/mlxrl/blob/d2d9ea89a7168b9737a574ee2cc510af29a0acab/mlxrl/policy/logprobs.py#L54-L66) · [Reference feature path](grpo/smoke.py)
 
 ## 3. Deviations and carry-forward decisions
 
@@ -89,7 +89,7 @@ The shared reference disables LoRA scales, runs on the immutable starting base a
 | Generated tokens and rollout time | 38 in 0.0489 s, ~777 tokens/s | 46 in 0.2177 s, ~211 tokens/s |
 | Bounded optimizer update time | 0.00939 s | 0.00759 s |
 
-The eight-test process had elapsed wall time **4.40 s** including imports, maximum RSS **369,557,504 bytes**, and zero recorded swaps. Fixture throughput varies with compilation, catch-up and counting only a handful of tokens. It cannot predict 1.485B throughput, full-model memory, or convergence. Full test transcript (local research archive)
+The eight-test process had elapsed wall time **4.40 s** including imports, maximum RSS **369,557,504 bytes**, and zero recorded swaps. With so few tokens, compilation and catch-up affect the measured throughput. The fixture cannot predict throughput, memory use or convergence for the 1.485B model. Full test transcript (local research archive)
 
 **Conversion preflight on a separate random fixture.** A width-64 OLMo2 with the original tokenizer passed the HF-to-MLX conversion gate. Unquantized FP32 maximum logit error was 0.000207 with matched greedy next tokens on all three probes. Group-64 affine 4-bit conversion gave maximum HF-to-MLX KL 0.001107 nats on this fixture and changed greedy next tokens. These tests exercise the real loaders and quantization command using synthetic weights. FP32 fixture parity (local research archive) · 4-bit fixture parity (local research archive)
 
@@ -110,7 +110,7 @@ The first quantized check was at the stored BF16 floating-parameter dtype. It me
 
 ### Three on-policy adapter updates
 
-The INT8 actor ran **seven groups of four**, for 28 generated completions and 156 tokens. Four groups had tied rewards and were recorded and skipped. The three mixed groups produced actual weight updates. The actual trainable set was **524,288 LoRA parameters** in 32 modules, about **0.0353%** of the 1.485B base. For the first group, the deliberate zero-advantage control used the same online samples. With $\beta=0$ it produced **gradient norm 0 and adapter delta 0**. The first real update then used its nonzero reward advantages with $\beta=0$ and Adam without weight decay. Its **gradient norm was 6.263179** and max adapter delta was **0.000316227**. This isolates the actual reward signal from regularization. Groups (local research archive) · [Measured optimizer updates](evidence/grpo-runs/foundation-001/smoke/updates.jsonl)
+The INT8 actor ran **seven groups of four**, for 28 generated completions and 156 tokens. Four groups had tied rewards and were recorded and skipped. The optimizer updated the weights on the three groups with mixed rewards. The trainable set was **524,288 LoRA parameters** in 32 modules, about **0.0353%** of the 1.485B base. For the first group, the deliberate zero-advantage control used the same online samples. With $\beta=0$ it produced **gradient norm 0 and adapter delta 0**. The first real update then used its nonzero reward advantages with $\beta=0$ and Adam without weight decay. Its **gradient norm was 6.263179** and max adapter delta was **0.000316227**. This isolates the actual reward signal from regularization. Groups (local research archive) · [Measured optimizer updates](evidence/grpo-runs/foundation-001/smoke/updates.jsonl)
 
 | Update / group | Rewards | KL coefficient | Adapter gradient norm | Max adapter change in step | Sampled KL | Optimizer step seconds |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -122,7 +122,7 @@ For example, group 0 produced advantages approximately $(0.57735,-1.73205,0.5773
 
 The maximum difference between sampler-normalized and raw cached selected-token log-probabilities was **$9.39\times10^{-7}$ nats**. Maximum difference between the actual recorded behavior law and full teacher-forced actor likelihood was **$3.67\times10^{-5}$ nats** across the training groups. Cached and teacher-forced reference likelihoods agreed within **$1.62\times10^{-5}$ nats**. All completion masks matched actual lengths. Start-to-end maximum adapter difference was **0.00123855**. The frozen backbone's full parameter digest was identical before and after, **dc14d28d4a9ce5a8a0cd4775935f8f5e9a3fad0be5a924f34b19b5aece584b5f**. The frozen reference probe logits and final hidden states were elementwise identical. The trained-policy probe changed, with a largest logit difference of 7.4195. [Complete measured result](evidence/grpo-runs/foundation-001/smoke/results.json)
 
-The **2,104,941-byte** adapter was saved, loaded into a fresh instance of the starting actor and checked against live output. Parameters and the complete probe logit vector matched exactly after reload. Greedy token IDs **1927, 100257** also matched. The adapter SHA-256 is **76977f7d5d6ce3b09b1b99ac6b4c0660e5bcf30a709074e881be8de7a29a6aa4**. This demonstrates real gradient learning and operational restore. All positive observed verifier scores were the integer-format partial reward. There were no exact answers in the required standalone format on these 28 training completions. Neither the measured policy change nor the reloaded text establishes improved arithmetic, preference alignment, or generalization. Trained adapter (local research archive)
+The **2,104,941-byte** adapter was saved, loaded into a fresh instance of the starting actor and checked against live output. Parameters and the complete probe logit vector matched exactly after reload. Greedy token IDs **1927, 100257** also matched. The adapter SHA-256 is **76977f7d5d6ce3b09b1b99ac6b4c0660e5bcf30a709074e881be8de7a29a6aa4**. The optimizer changed the adapter weights, and a fresh actor recovered the trained outputs from the checkpoint. All positive observed verifier scores were the integer-format partial reward. There were no exact answers in the required standalone format on these 28 training completions. Neither the measured policy change nor the reloaded text establishes improved arithmetic, preference alignment, or generalization. Trained adapter (local research archive)
 
 ### Local time and memory
 
@@ -140,7 +140,7 @@ The **2,104,941-byte** adapter was saved, loaded into a fresh instance of the st
 | Adapter reload verification | 0.461 s within smoke process |
 | Swaps reported during smoke process | 0 |
 
-Memory numbers use different counters and are not summed. The model checks and quantizations were separate processes. The verified original download took roughly an hour on this connection, with direct range retries after Xet 416 and connection errors. Download time is excluded from training measurements. The small group size, token cap, shared reference and microbatch of one define this resource envelope. Larger rollout groups, longer completions, independent reward models, and intrinsic modules need new measurements. HF process log (local research archive) · Unquantized MLX log (local research archive) · INT8 conversion log (local research archive) · Timed training transcript (local research archive)
+Each memory counter measures a different quantity. Read the values separately. The model checks and quantizations were separate processes. The verified original download took roughly an hour on this connection, with direct range retries after Xet 416 and connection errors. Download time is excluded from training measurements. The small group size, token cap, shared reference and microbatch of one define this resource envelope. Larger rollout groups, longer completions, independent reward models, and intrinsic modules need new measurements. HF process log (local research archive) · Unquantized MLX log (local research archive) · INT8 conversion log (local research archive) · Timed training transcript (local research archive)
 
 ## 6. Reproduction
 
@@ -163,7 +163,7 @@ grpo/.venv/bin/python -B -m unittest -v grpo.test_foundation
 grpo/run_foundation.sh .grpo-runs/foundation-reproduction
 ~~~
 
-The final command needs a fresh output directory and the original weight archive. It enforces weight checksum and conversion gates before training, writes process resource logs for each stage, generates up to 16 groups to obtain three updates, and records the trained adapter and reload evidence. It halts on any assertion failure. The intermediate converted checkpoints live under the run directory. A subsequent smoke run can reuse the verified INT8 directory with a fresh output path.
+Give the final command a fresh output directory and the original weight archive. It checks the weight checksum and conversion before training, logs resources at each stage, and samples up to 16 groups to obtain three updates. It then saves the trained adapter and records the reload check. It halts on any assertion failure. The intermediate converted checkpoints live under the run directory. A subsequent smoke run can reuse the verified INT8 directory with a fresh output path.
 
 ~~~
 grpo/.venv/bin/python -B -m grpo.smoke \

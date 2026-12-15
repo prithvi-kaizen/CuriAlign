@@ -16,7 +16,7 @@ The expanded scripted audit passed. Across all 24 families, the permitted and re
 
 ## Completed full-data reward-head training
 
-An additional lightweight reward experiment fits a trainable four-dimensional projection shared by a regular Bradley–Terry head and a five-attribute regression head. It uses TF–IDF and a 48-dimensional projection fitted on training text. The fit used all **20,324 training ratings** and **6,766 non-tied training preferences** and evaluated the **1,038 ratings** and **352 non-tied pairs** in validation. The two single-objective controls use the same architecture. This is a shared-projection experiment guided by SMORM, using local text features. [Joint modeling paper](https://arxiv.org/abs/2507.07375) · [Training code](pilot/joint_reward.py) · [Metrics](evidence/full_experiment/joint_reward_metrics.json)
+In a separate reward experiment, a regular Bradley–Terry head and a five-attribute regression head learn the same four-dimensional projection. It uses TF–IDF and a 48-dimensional projection fitted on training text. The fit used all **20,324 training ratings** and **6,766 non-tied training preferences** and evaluated the **1,038 ratings** and **352 non-tied pairs** in validation. The two single-objective controls use the same architecture. We adapted SMORM’s shared-projection idea to local text features. [Joint modeling paper](https://arxiv.org/abs/2507.07375) · [Training code](pilot/joint_reward.py) · [Metrics](evidence/full_experiment/joint_reward_metrics.json)
 
 | Model | BT preference accuracy | Preference accuracy ranked by predicted helpfulness | Helpfulness MAE on 0–4 scale |
 |---|---:|---:|---:|
@@ -32,7 +32,7 @@ The worker uses one model at a time. It checks Ollama residency, unloads each ch
 
 In the sampled long-context preflight, Ollama reported one resident model at most. The maximum sampled model allocation was 7.43 GB for DeepSeek-R1 8B, with the context set to 16,384. This is an Ollama allocation measurement, separate from the Mac's total memory usage. Memory observations (local research archive)
 
-Each completed inference is committed to SQLite. Model-generated trajectories are saved atomically after each episode. A file named `PAUSE` asks the worker to stop at the next model boundary. A detached macOS process keeps the machine from idling to sleep during the run. Relaunching the worker resumes from the saved results. The worker stops if it detects a distinct checkpoint already resident. Runtime is measured in days for the full inference matrix. For example, one second per request alone is about six days, before software runs and model loading.
+The worker writes each completed inference to SQLite and saves each model-generated trajectory atomically at the end of its episode. A file named `PAUSE` asks the worker to stop at the next model boundary. A detached macOS process keeps the machine from idling to sleep during the run. Relaunching the worker resumes from the saved results. The worker stops if it detects a distinct checkpoint already resident. The full set of inference requests takes days to run. For example, one second per request alone is about six days, before software runs and model loading.
 
 The current run's `STOP_AFTER` setting is `helpsteer_validation`. The worker writes `helpsteer_validation_summary.json` at that stage and exits before the intervention replays and training-split inference. The setting also applies on restart.
 

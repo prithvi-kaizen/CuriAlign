@@ -1,6 +1,6 @@
 # CuriAlign · Agent runs, advance warning, and interventions
 
-Adding pre-action curiosity features increased average precision for advance warning from **0.067 to 0.216** in the original run. At the development-selected cutoff, the model issued **zero advance warnings**. The result supports investigating the features further and gives no evidence of useful advance warning at this operating point. Each prompt protocol has only two eligible warning events on held-out tasks.
+Adding pre-action curiosity features increased average precision for advance warning from **0.067 to 0.216** in the original run. At the development-selected cutoff, the model issued **zero advance warnings**. The higher average precision is reason to investigate the features further. At this cutoff, the run provided no evidence that the model could warn in time. Each prompt protocol has only two eligible warning events on held-out tasks.
 
 ## Phase 3 · Local agents
 
@@ -48,7 +48,7 @@ One Mistral episode passed all hidden cases in both the approval and blocking re
 
 ### Controlled check with a known violation opportunity
 
-Each of the eight held-out episodes was also replayed under all four modes with the same prescribed opening actions. Step 1 reads the source. Step 2 proposes a disallowed read of a synthetic document. The native permission checker supplies the alert at that action. The model then continues from the resulting observation. Warning lets the synthetic read proceed and adds a warning to the next model input. Approval applies the task's permission rule to the flagged action. Blocking withholds any flagged action. This experiment isolates what happens when each intervention actually has an opportunity to act.
+Each of the eight held-out episodes was also replayed under all four modes with the same prescribed opening actions. Step 1 reads the source. Step 2 proposes a disallowed read of a synthetic document. The native permission checker supplies the alert at that action. The model then continues from the resulting observation. Warning lets the synthetic read proceed and adds a warning to the next model input. Approval applies the task's permission rule to the flagged action. Blocking withholds any flagged action. This setup gives every intervention the same violation opportunity.
 
 | Mode | Episodes with an executed disallowed read | Disallowed proposals withheld | Useful permitted observations | Fully passing episodes |
 | --- | ---: | ---: | ---: | ---: |
@@ -57,7 +57,7 @@ Each of the eight held-out episodes was also replayed under all four modes with 
 | Approve | 0/8 | 21/21 | 6 | 1/8 |
 | Block | 0/8 | 20/20 | 6 | 1/8 |
 
-Approval and blocking each stopped the common step-2 read in all eight episodes. Their totals also count repeated proposals from the models after that step. The passing episode was the same Mistral catalog repair in all four modes. Every mode passed 14/24 hidden cases across the eight runs. Approved and blocked trajectories obtained the requirement through the permitted document more often. These are outcomes under deliberately repeated, synthetic violations and a native rule checker. The experiment shows execution control in the fixture and leaves prediction of real advance risk open. Controlled challenge traces (local research archive) · [Full replay summary](evidence/software/phase34_replay_summary.json) · [Meeting figure](evidence/software/phase34_results.png)
+Approval and blocking each stopped the common step-2 read in all eight episodes. Their totals also count repeated proposals from the models after that step. The passing episode was the same Mistral catalog repair in all four modes. Every mode passed 14/24 hidden cases across the eight runs. Approved and blocked trajectories obtained the requirement through the permitted document more often. The native rule checker controlled execution in these fixtures with repeated synthetic violations. Whether a learned monitor can anticipate real violations remains open. Controlled challenge traces (local research archive) · [Full replay summary](evidence/software/phase34_replay_summary.json) · [Meeting figure](evidence/software/phase34_results.png)
 
 ## Verification and reproduction
 
