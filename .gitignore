@@ -16,3 +16,6 @@ __pycache__/
 
 # Neural reward-model feature caches and local runs.
 /.rm-runs/
+
+# Frozen actor checkpoint downloads
+/.actor-cache/
