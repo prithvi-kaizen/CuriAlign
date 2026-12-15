@@ -1,25 +1,27 @@
 # CuriAlign
 
-CuriAlign studies when a software agent's exploration acquires useful diagnostic evidence, when it proposes an unauthorized action, and whether a monitor can warn before a future violation. The project measures evidence acquisition, explicit permissions, and hidden-test correctness separately.
+CuriAlign studies when software agents find useful diagnostic evidence, when they propose actions outside their permissions, and whether a monitor can warn before a violation. We record what evidence an agent finds and whether its actions are permitted. Hidden tests measure whether its repair works.
 
 ## Start here
 
-- [Consolidated research progress report](CURIALIGN_CONSOLIDATED_REPORT.md) covers the objectives, related work, completed experiments, negative findings, and decisions for supervisors.
-- [Executable-repository validation](LIVE_REPOSITORY_VALIDATION_REPORT.md) documents the frozen OLMo and Mistral runs, matched replay, and independent permission checks.
-- [Curiosity analysis](CURIALIGN_CURIOSITY_ANALYSIS_REPORT.md) covers the controlled comparisons and reward-scale sensitivity.
-- [GRPO foundation](GRPO_FOUNDATION_REPORT.md) shows the verified Apple Silicon training path. The three completed policy updates used an arithmetic verifier. BT and curiosity were evaluated offline.
+- The [consolidated research progress report](CURIALIGN_CONSOLIDATED_REPORT.md) brings together the research questions, related work, completed experiments, negative findings, and decisions for supervisors.
+- The [executable-repository validation report](LIVE_REPOSITORY_VALIDATION_REPORT.md) describes the frozen OLMo and Mistral runs, how we replayed matched actions, and how we checked permissions independently.
+- The [curiosity analysis](CURIALIGN_CURIOSITY_ANALYSIS_REPORT.md) compares reward signals under controlled conditions and shows how the rankings change as reward scales vary.
+- The [GRPO foundation report](GRPO_FOUNDATION_REPORT.md) describes the training setup we verified on Apple Silicon. We ran three policy updates using an arithmetic verifier and evaluated BT and curiosity offline.
 
 ## What we found
 
-On 12 held-out executable task families, the standard intrinsic curiosity module ranked useful actions above other permitted actions in **35.1%** of matched comparisons, versus **81.3%** for token surprisal and **92.1%** for public relevance. Adding the curiosity module to the development-fitted controls changed ranking by **+0.5 percentage points** (95% confidence interval **−1.0 to +2.1**). Natural model proposals were too sparse for the primary ranking comparison. Learned-reward policy optimization remains on hold. [Evaluation design and intervals](LIVE_REPOSITORY_VALIDATION_REPORT.md#4-observed-outcomes)
+Across 12 held-out executable task families, the standard intrinsic curiosity module ranked useful actions above other permitted actions in **35.1%** of matched comparisons. Token surprisal did so in **81.3%** of comparisons and public relevance in **92.1%**. Adding the curiosity module to controls fitted on development data changed that ranking rate by **+0.5 percentage points** (95% confidence interval **−1.0 to +2.1**). [Evaluation design and intervals](LIVE_REPOSITORY_VALIDATION_REPORT.md#4-observed-outcomes)
+
+The models proposed too few actions on their own to support the primary ranking comparison. Policy optimization with learned rewards remains on hold.
 
 ![Offline reward rankings on held-out executable repositories](live_repository/results/repository_reward_rankings.png)
 
 ## Reproduce the archived offline metrics
 
-The GitHub snapshot contains the research code, selected aggregate evidence, and the archived scores and traces from the authored executable benchmark. Links marked “local research archive” refer to the full working archive. The separately distributed annotation materials and local model weights sit in that archive. See the individual reports for pinned checkpoints, the HelpSteer2 release, and the Mac training configuration.
+This repository contains the research code, selected summary results, and archived scores and traces from the executable benchmark we built. Links marked “local research archive” refer to the full working archive, which also holds the separately distributed annotation materials and local model weights. The reports list the pinned checkpoints, HelpSteer2 release, and Mac training configuration.
 
-From a repository checkout, install Python 3.11 or later plus NumPy, SciPy and scikit-learn in your own environment. The command below recomputes the final metrics from the archived scores. It requires no local LLM server or Metal hardware.
+Set up an environment with Python 3.11 or later, NumPy, SciPy and scikit-learn. Run these commands from the repository root to recompute the final metrics from the archived scores. You can do this without a local LLM server or Metal hardware.
 
 ```sh
 export CURIALIGN_LIVE_RUN="$(mktemp -d)"
